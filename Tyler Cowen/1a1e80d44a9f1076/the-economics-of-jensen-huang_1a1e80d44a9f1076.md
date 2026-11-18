@@ -1,0 +1,14 @@
+---
+id: "1a1e80d44a9f1076"
+subject: "The economics of Jensen Huang"
+from: "Marginal REVOLUTION <donotreply@wordpress.com>"
+to: ""
+date: 2026-11-17 05:49:05
+labels: ["CATEGORY_PERSONAL", "INBOX", "Tyler Cowen", "UNREAD"]
+label_ids: ["CATEGORY_PERSONAL", "INBOX", "Label_2466199532210586699", "UNREAD"]
+---
+Most of my assessment[ is very positive](https://marginalrevolution.com?action=user_content_redirect&uuid=c310cf05c2b7066fea87f40519be20f17783fe21dfa6457dd8414442e959e004&blog_id=42693868&post_id=94217&user_id=262258391&subs_id=225460721&signature=f0ef13a527bfa6b36aafe4afe1cd439d&email_name=new-post&user_email=ishan.mail@gmail.com&encoded_url=aHR0cHM6Ly94LmNvbS9UaGVGUC9zdGF0dXMvMjEyMjM3OTE4Njk0NTgxMDc2OA=&email_id=729c69537462b9f6a7b475a752491913), but I will excerpt this bit from [my latest Free Press piece](https://marginalrevolution.com?action=user_content_redirect&uuid=1a713641c76c124f5c7511fa0704248d910d67cc354e65cbeb17f57b6241e0fd&blog_id=42693868&post_id=94217&user_id=262258391&subs_id=225460721&signature=318c48a5f912caf602056b16c961f734&email_name=new-post&user_email=ishan.mail@gmail.com&encoded_url=aHR0cHM6Ly93d3cudGhlZnAuY29tL3AvdHlsZXItY293ZW4taG93LW11Y2gtaXMtYS1jZW8td29ydGgtamVuc2VuLWh1YW5nLW52aWRpYT91dG1fc291cmNlPXN1YnN0YWNrJnV0bV9tZWRpdW09ZW1haWw&email_id=729c69537462b9f6a7b475a752491913):
+Finally, the company was not built to withstand Huang’s departure. Too much authority and knowledge were concentrated in his hands, as evidenced by
+[his practice]of having about 60 different people reporting directly to him. Whatever you may think of that system as a day-to-day routine, it can turn disastrous when the person at the top leaves. No one else has collected and interpreted the information those 60 subordinates have imparted to the CEO. We will see how his interim successor Colette Kress does, but there is a great danger that a lot of the contextual understanding of the company and business departed with Huang.Again, all those direct reports may have worked wonderfully when things were going great, but as a more general practice it is not resilient. Another way to put the point is that the very best CEOs make themselves at least partially dispensable, rather than indispensable. So a large share price decline, following Huang’s resignation, is a sign of his failures as well as his successes. As one set of commentators
+[wrote recently]: “the company was never built for him not to be there.”
+And [one of the very best Ben Thompson columns](https://marginalrevolution.com?action=user_content_redirect&uuid=5db38d4cbf6577dfeec8f2c1ad90bf05d394fe93b91ad078eb2a1bcfa86010f7&blog_id=42693868&post_id=94217&user_id=262258391&subs_id=225460721&signature=65fc6131e9f56e3ad8c5e73a30d4a5d9&email_name=new-post&user_email=ishan.mail@gmail.com&encoded_url=aHR0cHM6Ly94LmNvbS9zdHJhdGVjaGVyeS9zdGF0dXMvMjEyMjI5OTQyMzQ1MTY1NjI4NA=&email_id=729c69537462b9f6a7b475a752491913) (gated!) is on Huang and Nvidia.

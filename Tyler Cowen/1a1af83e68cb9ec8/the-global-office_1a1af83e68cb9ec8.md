@@ -1,0 +1,11 @@
+---
+id: "1a1af83e68cb9ec8"
+subject: "The Global Office"
+from: "Marginal REVOLUTION <donotreply@wordpress.com>"
+to: ""
+date: 2026-11-06 06:20:18
+labels: ["CATEGORY_PERSONAL", "INBOX", "Tyler Cowen", "UNREAD"]
+label_ids: ["CATEGORY_PERSONAL", "INBOX", "Label_2466199532210586699", "UNREAD"]
+---
+This paper argues that globalisation’s frontier has shifted from manufacturing GVCs to services GVCs: from the Global Factory to the Global Office. While the Factory remains larger in gross trade, the Office is growing much faster. A heatmap of trade in intermediates shows that the Factory is bloc-shaped and dominated by China, whereas the Office is star-shaped and dominated by America. Gravity estimates show that distance matters less for Office exports, but time zones matter more: each hour of time-zone separation reduces Office exports by roughly 4%, while having no effect on Factory exports. Importantly, all of the world’s export-linked net job creation between 2008 and 2022 occurred in digitally delivered services rather than manufacturing, and trade-linked service jobs command higher average pay globally. The Factory-to-Office shift is also reshaping development. Most emerging economies have seen export-led growth tilt towards services, but their service exports are not yet large enough to drive overall GDP growth the way manufacturing did historically. The big picture is that globalisation’s second unbundling is running out of steam even as its third unbundling is powering ahead. The paper, which raises more questions than it answers, closes with the conjecture that the future of trade is services.
+That is from [a new NBER working paper](https://marginalrevolution.com?action=user_content_redirect&uuid=bf9f1c1b38028f0a37372010b28519c9a83145e4198ca2104a8aed249f84d088&blog_id=42693868&post_id=94138&user_id=262258391&subs_id=225460721&signature=910bdde799cbe8e360023f6c1d124e4c&email_name=new-post&user_email=ishan.mail@gmail.com&encoded_url=aHR0cHM6Ly93d3cubmJlci5vcmcvcGFwZXJzL3czNTk3NSNmcm9tcnNz&email_id=ab4122b9afa664d466c431fbf3c84338) by Richard Baldwin.

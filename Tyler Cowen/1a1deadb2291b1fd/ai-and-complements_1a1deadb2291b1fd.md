@@ -1,0 +1,11 @@
+---
+id: "1a1deadb2291b1fd"
+subject: "AI and complements"
+from: "Marginal REVOLUTION <donotreply@wordpress.com>"
+to: ""
+date: 2026-11-15 10:08:07
+labels: ["CATEGORY_PERSONAL", "INBOX", "Tyler Cowen", "UNREAD"]
+label_ids: ["CATEGORY_PERSONAL", "INBOX", "Label_2466199532210586699", "UNREAD"]
+---
+In a “weak links” model of production, where tasks are complements, the gains from automation tend to arrive slowly because output is constrained by the least productive tasks. But the same complementarity makes attacks more harmful and easier to execute. For example, with an elasticity of substitution across tasks of 0.2, automating tasks worth 1 percent of GDP with a tenfold increase in productivity raises output by less than one percent, while cutting their productivity tenfold lowers output by 68 percent on impact. Whena larger AI sector simultaneously makes AI models more capable and attacks more likely, the positive productivity spillover is negligible compared with the potential damage, so the market overinvests in AI. In a weak-link economy, the costs and benefits from AI can be extremely asymmetric.
+That is from [a recent "in progress" manuscript](https://marginalrevolution.com?action=user_content_redirect&uuid=8440831ad9b5abd6b887411598b1ac04c37fe1b35a03b68a28458edbbb6e7207&blog_id=42693868&post_id=94207&user_id=262258391&subs_id=225460721&signature=1b874fcd2e1feeccf60ff179d8983ffc&email_name=new-post&user_email=ishan.mail@gmail.com&encoded_url=aHR0cHM6Ly9jaHJpc3RvcGhlcnRvbmV0dGkuY29tL2ZpbGVzL3BhcGVycy9Kb25lc1RvbmV0dGlfV2Vha0xpbmtzUmlzay5wZGY&email_id=098ad0a333be5f7097c9b901aa03e0a5) by Charles I. Jones and Christopher Tonetti. Via [Lukas Freund](https://marginalrevolution.com?action=user_content_redirect&uuid=1dd86cc4aac2ca33ba51f8272b92d9b614286efae199afe70c56bc96d547f237&blog_id=42693868&post_id=94207&user_id=262258391&subs_id=225460721&signature=c18eee10a30766006b0e8baafc57fe36&email_name=new-post&user_email=ishan.mail@gmail.com&encoded_url=aHR0cHM6Ly94LmNvbS9fTHVrYXNGcmV1bmRfL3N0YXR1cy8yMTIxNjcyMjgyOTYzNTgzMDg3&email_id=098ad0a333be5f7097c9b901aa03e0a5).

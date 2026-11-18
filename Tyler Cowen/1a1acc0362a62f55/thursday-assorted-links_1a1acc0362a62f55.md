@@ -1,0 +1,14 @@
+---
+id: "1a1acc0362a62f55"
+subject: "Thursday assorted links"
+from: "Marginal REVOLUTION <donotreply@wordpress.com>"
+to: ""
+date: 2026-11-05 17:27:19
+labels: ["CATEGORY_PERSONAL", "INBOX", "Tyler Cowen"]
+label_ids: ["CATEGORY_PERSONAL", "INBOX", "Label_2466199532210586699"]
+---
+2. [Data on the flattening of consumer culture](https://marginalrevolution.com?action=user_content_redirect&uuid=c95afb0903787e1d9d33da12fdfa0b956f7f4f4c71fd5c948d123b4cf249a74d&blog_id=42693868&post_id=94133&user_id=262258391&subs_id=225460721&signature=58e6d7315b4518f9774643877f02af9c&email_name=new-post&user_email=ishan.mail@gmail.com&encoded_url=aHR0cHM6Ly93d3cubnl0aW1lcy5jb20vMjAyNi8xMC8zMS9hcnRzL2xhdXJlbi1sZWVrLWFsZ29yaXRobXMtY3VsdHVyZS5odG1s&email_id=9015e6a9a22cdd3861a95434d78873bd) (NYT). One-sided, but still of interest.
+3. [A new and better measure of how much of educational value is signaling](https://marginalrevolution.com?action=user_content_redirect&uuid=ff24f6632be1211456e0913f1e515682fc95d867f8c120a9eb5cb5979686b22c&blog_id=42693868&post_id=94133&user_id=262258391&subs_id=225460721&signature=ef1163baa864b3ce4bc476f7262da6eb&email_name=new-post&user_email=ishan.mail@gmail.com&encoded_url=aHR0cHM6Ly94LmNvbS9jYXB0Z291ZGEyNC9zdGF0dXMvMjEwMDY3MDIzNDg4OTcxNTk5NA=&email_id=9015e6a9a22cdd3861a95434d78873bd).
+4. [Inside joke concerning the Pope that only some Beatles fans will get](https://marginalrevolution.com?action=user_content_redirect&uuid=caed2dfd456cd6b645d0389b1b225840f7e93aab7809ff2693f8a2777bbaf2cd&blog_id=42693868&post_id=94133&user_id=262258391&subs_id=225460721&signature=bfdada2984ace8c485c8c2f6a5141284&email_name=new-post&user_email=ishan.mail@gmail.com&encoded_url=aHR0cHM6Ly94LmNvbS90cmF2ZWxpbndpbGJyaS9zdGF0dXMvMjExODEzNzY2ODk2MTc2MzQ0Mz9zPTYx&email_id=9015e6a9a22cdd3861a95434d78873bd).
+5. [U.S. productivity growth is looking up](https://marginalrevolution.com?action=user_content_redirect&uuid=12c24713b5822121d39bd0f1045896287d8374404611d8f0b7cd1ffc387de76c&blog_id=42693868&post_id=94133&user_id=262258391&subs_id=225460721&signature=012024a4e0b308e5ce7c3abca7cf99da&email_name=new-post&user_email=ishan.mail@gmail.com&encoded_url=aHR0cHM6Ly94LmNvbS9lcmlrYnJ5bi9zdGF0dXMvMjExODM0OTcwNTkwNjEyNzAyMQ=&email_id=9015e6a9a22cdd3861a95434d78873bd).
+6. [NYT on Dario](https://marginalrevolution.com?action=user_content_redirect&uuid=7dca57f5a104011504fef3dc30d39234e802d3b93bd0183d1fa1dd7c9c043dc0&blog_id=42693868&post_id=94133&user_id=262258391&subs_id=225460721&signature=5e0ca434db9aad4b001aad02ae420fe5&email_name=new-post&user_email=ishan.mail@gmail.com&encoded_url=aHR0cHM6Ly93d3cubnl0aW1lcy5jb20vMjAyNi8xMS8wNS90ZWNobm9sb2d5L2RhcmlvLWFtb2RlaS1hbnRocm9waWMtYWkuaHRtbA=&email_id=9015e6a9a22cdd3861a95434d78873bd).

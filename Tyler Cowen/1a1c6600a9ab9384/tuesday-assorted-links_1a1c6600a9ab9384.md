@@ -1,0 +1,13 @@
+---
+id: "1a1c6600a9ab9384"
+subject: "Tuesday assorted links"
+from: "Marginal REVOLUTION <donotreply@wordpress.com>"
+to: ""
+date: 2026-11-10 16:52:24
+labels: ["CATEGORY_PERSONAL", "INBOX", "Tyler Cowen"]
+label_ids: ["CATEGORY_PERSONAL", "INBOX", "Label_2466199532210586699"]
+---
+2. [Hayek for our time, by Cass Sunstein, free download for two weeks](https://marginalrevolution.com?action=user_content_redirect&uuid=8848f0124ff3e6aba1203cbc39bcd4bcc67d0f1754063eafedadc22351381ff8&blog_id=42693868&post_id=94169&user_id=262258391&subs_id=225460721&signature=15b9554f0633091366766ccc982f062b&email_name=new-post&user_email=ishan.mail@gmail.com&encoded_url=aHR0cHM6Ly93d3cuY2FtYnJpZGdlLm9yZy9jb3JlL2VsZW1lbnRzL2hheWVrLWZvci1vdXItdGltZS8wMjNENjQ2MTUxMDk5MUI4MUI0RDM4Njg3MzlGRTAyMw=&email_id=6f6f901fc4e5345368ff1a429b29ee9c).
+3. [Works in Progress is looking for business and finance writers](https://marginalrevolution.com?action=user_content_redirect&uuid=c399a9ee0fe95c77bdbbd6c92cc88b6da0d00c9977c86eec2b127b8c34a9445c&blog_id=42693868&post_id=94169&user_id=262258391&subs_id=225460721&signature=63d91ee4a67eefad77058e262e7e5615&email_name=new-post&user_email=ishan.mail@gmail.com&encoded_url=aHR0cHM6Ly94LmNvbS9iaXJkeXdvcmQvc3RhdHVzLzIxMTk4MDM3OTI0MTM1ODE1NTI/YT1Hd05UYnpNQlctb2hsclVoUzVFJnM9NDY&email_id=6f6f901fc4e5345368ff1a429b29ee9c).
+4.[ Matthew Lilley on Harvard grad students](https://marginalrevolution.com?action=user_content_redirect&uuid=7102ca7b121e195d35d656b0a7dece32d9373cabc849082378175f80ff2cee29&blog_id=42693868&post_id=94169&user_id=262258391&subs_id=225460721&signature=3d3de4c13561005e1164b30d474de202&email_name=new-post&user_email=ishan.mail@gmail.com&encoded_url=aHR0cHM6Ly94LmNvbS9NYXR0R0xpbGxleS9zdGF0dXMvMjExOTc0MDM0MDc2OTA1NDk5Nw=&email_id=6f6f901fc4e5345368ff1a429b29ee9c). I believe they teach the permanent income hypothesis there?
+5. [Ethan Mollick on Fable 5.2](https://marginalrevolution.com?action=user_content_redirect&uuid=f8bd9103cae55e8962fcfe6552296daceca44005d0889da4b4cca3842a66dda3&blog_id=42693868&post_id=94169&user_id=262258391&subs_id=225460721&signature=4526ed83c0bb708f3d61f29813817b81&email_name=new-post&user_email=ishan.mail@gmail.com&encoded_url=aHR0cHM6Ly93d3cub25ldXNlZnVsdGhpbmcub3JnL3AvZmFibGUtNTItYW5kLWphZ2dlZC1hZ2k/dXRtX3NvdXJjZT1wb3N0LWVtYWlsLXRpdGxlJnB1YmxpY2F0aW9uX2lkPTExODA2NDQmcG9zdF9pZD0yMjA0Nzk4MzUmdXRtX2NhbXBhaWduPWVtYWlsLXBvc3QtdGl0bGUmaXNGcmVlbWFpbD10cnVlJnI9M285JnRyaWVkUmVkaXJlY3Q9dHJ1ZSZ1dG1fbWVkaXVtPWVtYWls&email_id=6f6f901fc4e5345368ff1a429b29ee9c).
