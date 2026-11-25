@@ -1,0 +1,11 @@
+---
+id: "1a2123a947479ad0"
+subject: "How did the United States become a lawyerly society?"
+from: "Marginal REVOLUTION <donotreply@wordpress.com>"
+to: ""
+date: 2026-11-25 10:22:38
+labels: ["CATEGORY_PERSONAL", "INBOX", "Tyler Cowen"]
+label_ids: ["CATEGORY_PERSONAL", "INBOX", "Label_2466199532210586699"]
+---
+Between 1970 and 1990 the U.S. legal services industry underwent a dramatic demand shift. Its employment share more than doubled and the relative wages of lawyers rose by 60%, in contrast to stability before and after. We attribute this shift to three related changes in the legal environment: a wave of new legislation and regulation broadened the scope of the law, left its application uncertain, and enlisted private lawyers to enforce it through fee-shifting. Using over a century of data, we show that lawyers’ employment and compensation track all three changes. Event studies link specific statutes to increased litigation and demand for the affected fields of law. Other explanations, including lawyer quality, industrial composition, and technology, do not account for the demand shift. We estimate that legislative uncertainty accounts for roughly 13% of the demand shift—a cost of about $23 billion in 2024 alone.
+That is from [a new paper](https://marginalrevolution.com?action=user_content_redirect&uuid=5cb5582a11bf3888a8ebd68c912901d52c5d9df762a7e87e0da26c641d0950ec&blog_id=42693868&post_id=94262&user_id=262258391&subs_id=225460721&signature=98893f06efec32297fb2bf90ffe58796&email_name=new-post&user_email=ishan.mail@gmail.com&encoded_url=aHR0cHM6Ly9zdGF0aWMxLnNxdWFyZXNwYWNlLmNvbS9zdGF0aWMvNWFjZDU1ZGIzNjA5OWJmZmY5MGJmNWQ2L3QvNmFiNDNiNTA3YmZmN2M1OTVmMTEwYWIzLzE3OTAxOTY1NjAyNzQvUmVzaGVmU2xhdHRlcnlfTGF3eWVyc19TZXB0MjAyNi5wZGY&email_id=c3684dfbca40a84cbac7912941fe76af) by Ariell Resheff and Cailin Slattery. Via [Krzysztof Tyszka-Drozdowski](https://marginalrevolution.com?action=user_content_redirect&uuid=648098bea7ddf5736498b3b2c0f070b251b04360618a01030b0247742d7f6157&blog_id=42693868&post_id=94262&user_id=262258391&subs_id=225460721&signature=a6a27b24ab42ae484d55500a59668a54&email_name=new-post&user_email=ishan.mail@gmail.com&encoded_url=aHR0cHM6Ly90eXN6a2EtZHJvemRvd3NraS5jb20v&email_id=c3684dfbca40a84cbac7912941fe76af).

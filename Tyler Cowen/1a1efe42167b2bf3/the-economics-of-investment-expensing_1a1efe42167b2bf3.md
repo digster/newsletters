@@ -1,0 +1,11 @@
+---
+id: "1a1efe42167b2bf3"
+subject: "The economics of investment expensing"
+from: "Marginal REVOLUTION <donotreply@wordpress.com>"
+to: ""
+date: 2026-11-18 18:21:06
+labels: ["CATEGORY_PERSONAL", "INBOX", "Tyler Cowen", "UNREAD"]
+label_ids: ["CATEGORY_PERSONAL", "INBOX", "Label_2466199532210586699", "UNREAD"]
+---
+In July 2025, the One Big Beautiful Bill Act made 100% equipment expensing permanent after two decades of temporary bonus depreciation. I evaluate this reform in a general-equilibrium heterogeneous-firm model with collateral constraints and nonrefundable tax deductions. When matched to U.S. tax-return and Compustat moments, the model yields three findings. First, permanent expensing raises long-run capital by 4.5% and output and real wages by 1.1%, roughly double the gains without financial frictions. Per present-value dollar of forgone corporate tax revenue, expensing builds 5.6 times as much capital as a tax rate cut, versus 3.4 times without financial frictions. Second, first-year capital purchases are U-shaped in firm age: young constrained firms and mature profitable firms expand, whereas unconstrained middle-aged firms whose investment exceeds taxable income delay purchases. Third, making expensing permanent gives up countercyclical bonus depreciation; enacted at the onset of a recession, a two-year bonus offsets 44% of the five-year investment drop.
+Here is [the paper](https://marginalrevolution.com?action=user_content_redirect&uuid=74a19f79c2433c915566580b375a1831692081625dbbaf237f8e346a05a474f8&blog_id=42693868&post_id=94236&user_id=262258391&subs_id=225460721&signature=8d764eddf7e1d4ba088f7be0a8c343c2&email_name=new-post&user_email=ishan.mail@gmail.com&encoded_url=aHR0cHM6Ly9kcml2ZS5nb29nbGUuY29tL2ZpbGUvZC8xaS1Na3VLWXRJdHBubWxGdFk5TGhtanJCU3pMWE80d0kvdmlldw=&email_id=4cf3957141fc34856b9a2636ac4631f2) by [Doruk Gökalp](https://marginalrevolution.com?action=user_content_redirect&uuid=4f78a17a248b254088e582b8171ebaebcfe50ea4b4e7d9cbc1b73507f63af554&blog_id=42693868&post_id=94236&user_id=262258391&subs_id=225460721&signature=771616e1af333e43ff180e9eea7e0912&email_name=new-post&user_email=ishan.mail@gmail.com&encoded_url=aHR0cHM6Ly9kb3J1a2dva2FscC5jb20v&email_id=4cf3957141fc34856b9a2636ac4631f2), who is on the job market this year from NYU.

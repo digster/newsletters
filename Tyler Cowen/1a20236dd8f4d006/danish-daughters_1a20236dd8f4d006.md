@@ -1,0 +1,13 @@
+---
+id: "1a20236dd8f4d006"
+subject: "Danish daughters"
+from: "Marginal REVOLUTION <donotreply@wordpress.com>"
+to: ""
+date: 2026-11-22 07:44:39
+labels: ["CATEGORY_PERSONAL", "INBOX", "Tyler Cowen", "UNREAD"]
+label_ids: ["CATEGORY_PERSONAL", "INBOX", "Label_2466199532210586699", "UNREAD"]
+---
+Using Danish administrative data, we compare parents of only children who experience a stroke at the same age and differ only in the gender of their child.
+Before the stroke, parents of daughters and parents of sons follow similar health trajectories, with comparable levels of pre-existing conditions and healthcare utilization. After the stroke, a survival gap opens and grows, and parents of daughters are 1.5 percentage points more likely to be alive by year five. Over the same period, daughters adjust more than sons along several margins: they become more likely to live near their parents, less likely to be married, and have fewer children, consistent with greater involvement in informal caregiving.
+Crucially, parents of daughters use more physical rehabilitation, an elective type of formal care that requires sustained engagement. Rather than crowding out formal provision, daughters appear more likely to help parents navigate and use professional services. Informal and formal care can therefore operate, at least in part, as complements in the response to severe health shocks.
+[That recent work](https://marginalrevolution.com?action=user_content_redirect&uuid=7a1472435ce7fb7ab8a6953c999682c7865148ca4e418d92e3a0b6ba19f5f806&blog_id=42693868&post_id=94247&user_id=262258391&subs_id=225460721&signature=ee1efbb0bf033aed94cef0c9f19d87f6&email_name=new-post&user_email=ishan.mail@gmail.com&encoded_url=aHR0cHM6Ly93d3cuaWZuLnNlL2VuL3B1YmxpY2F0aW9ucy93b3JraW5nLXBhcGVycy8yMDI2LzE1NzAv&email_id=5b896c55facaab7bd933810a1f2db9e1) is from recent work by [Elin Colmsjö](https://marginalrevolution.com?action=user_content_redirect&uuid=2a9dbf57f95e6df9bfbef84c83a002464db22ce56b346e47e04c681b54593e44&blog_id=42693868&post_id=94247&user_id=262258391&subs_id=225460721&signature=453c571e853443cc87439a6cec12e371&email_name=new-post&user_email=ishan.mail@gmail.com&encoded_url=aHR0cHM6Ly93d3cuaWZuLnNlL2VuL3Jlc2VhcmNoZXJzL2lmbi1yZXNlYXJjaGVyL2VsaW4tY29sbXNqby8&email_id=5b896c55facaab7bd933810a1f2db9e1), Francesco Ruggieri, and Matteo Saccarola. Via the excellent [Samir Varma](https://marginalrevolution.com?action=user_content_redirect&uuid=61a331f6a6a453668b2c87b0262f33301810ed663edf36f02f3c355cc93dd390&blog_id=42693868&post_id=94247&user_id=262258391&subs_id=225460721&signature=a0e640430e26395d9682c1ff6ac54e92&email_name=new-post&user_email=ishan.mail@gmail.com&encoded_url=aHR0cHM6Ly94LmNvbS9zYW1pcnZhcm1h&email_id=5b896c55facaab7bd933810a1f2db9e1).

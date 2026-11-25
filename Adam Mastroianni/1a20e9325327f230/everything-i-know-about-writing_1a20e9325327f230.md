@@ -1,0 +1,12 @@
+---
+id: "1a20e9325327f230"
+subject: "Everything I know about writing"
+from: "Adam Mastroianni <experimentalhistory@substack.com>"
+to: ""
+date: 2026-11-24 17:18:25
+labels: ["Adam Mastroianni", "CATEGORY_PERSONAL", "INBOX", "UNREAD"]
+label_ids: ["Label_7809102548325458452", "CATEGORY_PERSONAL", "INBOX", "UNREAD"]
+---
+Thanks for reading! For the next two weeks, you can support the blog at 50% off the normal rate by going to Happy Thanksgiving and be back soon with posts for everybody! 1.A few years ago, some researchers put ants and humans in a head-to-head battle of wits. The task was to maneuver an awkwardly sized object through a series of obstacles, like this: Humans and ants competed both as individuals and in groups. The humans were forbidden from communicating with one another (I guess to make the playing field more level with the ants?), and they were made the wear sunglasses and masks to prevent any nonverbal signals. The ants were allowed to do whatever they wanted, on account of them being ants. Researchers “incubated” the objects in cat food and rubbed them with tuna to make them “seem like attractive food items to the ants” (I assume humans were spared this step). I have read the paper multiple times and I still don’t really understand why they did any of this, but I bring this up because watching those videos, I think to myself: that’s exactly what writing is. It’s maneuvering an awkwardly sized idea into someone’s head. It’s getting the thing wedged in the wrong spot and then backing up to reorient it. It’s wondering why something that looks so easy can be so hard. And occasionally, the whole thing reeks of tuna. 2.Trying to write drives most people nuts, but nobody ever told me that there’s a good nuts and a bad nuts. Bad nuts is when you’re sitting there thinking the same thing over and over again, or thinking nothing at all, just drumming your fingers on the desk and checking your email every 17 seconds, like “hmm...words...words...what is a word...”. This is both painful and pointless. Good nuts is when you’re trying a million things a minute and almost all of them are failing. Like:
+This is also painful, but it ultimately results in something that you want to show other people. In this way, it is very similar to getting your unibrow waxed... Subscribe to Experimental History to unlock the rest.Become a paying subscriber of Experimental History to get access to this post and other subscriber-only content. A subscription gets you:
+|

@@ -1,0 +1,12 @@
+---
+id: "1a1f7fb9b5b9bb7b"
+subject: "Phonics-based Instruction and Student Achievement"
+from: "Marginal REVOLUTION <donotreply@wordpress.com>"
+to: ""
+date: 2026-11-20 08:03:43
+labels: ["CATEGORY_PERSONAL", "INBOX", "Tyler Cowen", "UNREAD"]
+label_ids: ["CATEGORY_PERSONAL", "INBOX", "Label_2466199532210586699", "UNREAD"]
+---
+That is [a new NBER working paper](https://marginalrevolution.com?action=user_content_redirect&uuid=815e4c59c6f6db620176bc79c56338ce219a91047f0ca0cec871a93664c47714&blog_id=42693868&post_id=94230&user_id=262258391&subs_id=225460721&signature=fbd25a6af1baf08d02d17eabc6bb8735&email_name=new-post&user_email=ishan.mail@gmail.com&encoded_url=aHR0cHM6Ly93d3cubmJlci5vcmcvcGFwZXJzL3czNjAxOCNmcm9tcnNz&email_id=19fe908baeba1dd9315c9b5a7f82f7e6) by . Abstract:
+Reading is a foundational skill, yet fewer than one in three US fourth graders read at a proficient level. How best to teach reading and improve educational attainment has been an active policy debate for decades. Recently, phonics-based approaches have surged in popularity, even though the largest attempt to put similar methods into classrooms was previously abandoned out of concerns that the program was ineffective. This paper studies Reading First, a nearly $1 billion per year federal program established under No Child Left Behind that promoted phonics-based instruction in K-3 classrooms. Exploiting administrative data from Texas and program eligibility formulas, we estimate effects via difference-in-differences and instrumental variables specifications. We find that eligibility increased third-grade reading test scores by 0.1 standard deviations and that effects persisted through at least the eighth grade. An analysis of digitized exam questions shows that treated students outperformed peers on questions that required basic decoding skills and those with more words, a benefit that also drove improvements in math scores. We follow exposed cohorts into early adulthood, finding that the program increased on-time high school graduation, college enrollment, four-year college completion, and adult earnings at age 25.
+As with many "ban cell phones in schools" papers, I find these results underwhelming. Nonetheless phonics education always has made sense to me.

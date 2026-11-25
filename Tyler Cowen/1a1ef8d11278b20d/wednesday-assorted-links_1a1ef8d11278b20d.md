@@ -1,0 +1,14 @@
+---
+id: "1a1ef8d11278b20d"
+subject: "Wednesday assorted links"
+from: "Marginal REVOLUTION <donotreply@wordpress.com>"
+to: ""
+date: 2026-11-18 16:46:01
+labels: ["CATEGORY_PERSONAL", "INBOX", "Tyler Cowen"]
+label_ids: ["CATEGORY_PERSONAL", "INBOX", "Label_2466199532210586699"]
+---
+1. [Chinese AI companies way down in value](https://marginalrevolution.com?action=user_content_redirect&uuid=d4b0394d09a4f1e29e9e11c19ee0cb23ba43bfa0da34681941c15a1e61829c52&blog_id=42693868&post_id=94226&user_id=262258391&subs_id=225460721&signature=e6bd905a5032d130dd91fc499b91ccd1&email_name=new-post&user_email=ishan.mail@gmail.com&encoded_url=aHR0cHM6Ly94LmNvbS9UaGVTdGFsd2FydC9zdGF0dXMvMjEyMjY5NDc0ODY2NjUyODE2OA=&email_id=6dc47f8b43678d02c70051c056b01815).
+2. [Allison Schrager is starting a podcast with Ken Rogoff](https://marginalrevolution.com?action=user_content_redirect&uuid=10b6feb2cf73b4d7aa233f14d6f7e13b1d79dd936b6b84469a9a6765468bf1d7&blog_id=42693868&post_id=94226&user_id=262258391&subs_id=225460721&signature=328d2f6e563fb79978cbd80a7c081322&email_name=new-post&user_email=ishan.mail@gmail.com&encoded_url=aHR0cHM6Ly94LmNvbS9BbGxpc29uU2NocmFnZXIvc3RhdHVzLzIxMjI3OTQ2MTUzNjc1MTI0ODQ&email_id=6dc47f8b43678d02c70051c056b01815).
+3. [Extensive survey of students on AI](https://marginalrevolution.com?action=user_content_redirect&uuid=fa18a49ee4af6829a443a9e17f58a02d9b3a70cf405e91bb95a6e3e63ae44b18&blog_id=42693868&post_id=94226&user_id=262258391&subs_id=225460721&signature=ebc2cc462e895d0d3c4612cbd120c9ae&email_name=new-post&user_email=ishan.mail@gmail.com&encoded_url=aHR0cHM6Ly93d3cubmJlci5vcmcvcGFwZXJzL3czNjAyMSNmcm9tcnNz&email_id=6dc47f8b43678d02c70051c056b01815).
+5. [New version of Claude Blattman](https://marginalrevolution.com?action=user_content_redirect&uuid=dda412fdb51664eb8c859ccf153f8ed4fabb2a24902e856389f778b67d3e7372&blog_id=42693868&post_id=94226&user_id=262258391&subs_id=225460721&signature=07b904f8d7941b35d12e44621fd2466e&email_name=new-post&user_email=ishan.mail@gmail.com&encoded_url=aHR0cHM6Ly9jbGF1ZGVibGF0dG1hbi5jb20v&email_id=6dc47f8b43678d02c70051c056b01815).
+6. [Seb Krier on the Christiano interview](https://marginalrevolution.com?action=user_content_redirect&uuid=98f974fa88423202e881a943bb65c58d490fce537e340e4fc64d5c5a0cf97a3c&blog_id=42693868&post_id=94226&user_id=262258391&subs_id=225460721&signature=8167489097cc9aafde892e9dbd3a8009&email_name=new-post&user_email=ishan.mail@gmail.com&encoded_url=aHR0cHM6Ly94LmNvbS9zZWJrcmllci9zdGF0dXMvMjEyMzAxNTQ3MzUwNzczMzc3Nw=&email_id=6dc47f8b43678d02c70051c056b01815). The whole dialogue over this interview is a good example of why we have needed (and not really received) a peer-reviewed tier to the discourse on these aspects of AI safety. A more rigorous argument really needed to be forced here.
