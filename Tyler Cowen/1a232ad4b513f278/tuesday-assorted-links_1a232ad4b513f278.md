@@ -1,0 +1,13 @@
+---
+id: "1a232ad4b513f278"
+subject: "Tuesday assorted links"
+from: "Marginal REVOLUTION <donotreply@wordpress.com>"
+to: ""
+date: 2026-12-01 17:35:46
+labels: ["CATEGORY_PERSONAL", "INBOX", "Tyler Cowen"]
+label_ids: ["CATEGORY_PERSONAL", "INBOX", "Label_2466199532210586699"]
+---
+1. [A quick take on post-quantum lattice-based algorithms](https://marginalrevolution.com?action=user_content_redirect&uuid=3ba8ec832b17e35b727a40ec136129f798568e0e276c146ee5acc6338df01c73&blog_id=42693868&post_id=94302&user_id=262258391&subs_id=225460721&signature=9a1e7bfe1be36d919d6702f9519ab254&email_name=new-post&user_email=ishan.mail@gmail.com&encoded_url=aHR0cHM6Ly94LmNvbS9uaWNfY2FydGVyL3N0YXR1cy8yMTI3NDYwNjk1MTU1MzQzNjQwP3M9NjE&email_id=408219f0609f558e40a1c8685ce7f7e6).
+2. [Is this the socialist left-wing vision for Europe? ](https://marginalrevolution.com?action=user_content_redirect&uuid=ec25ede70ff897ac6d45a5a50c840438d7d20f7e769d43359f8b692c206f648d&blog_id=42693868&post_id=94302&user_id=262258391&subs_id=225460721&signature=2b1e488c61e0a5a45cd800f5d1ff1401&email_name=new-post&user_email=ishan.mail@gmail.com&encoded_url=aHR0cHM6Ly94LmNvbS95YW5pc3Zhcm91ZmFraXMvc3RhdHVzLzIxMjc0MjMzNzkzNDI4NTYzOTk/cz02MQ=&email_id=408219f0609f558e40a1c8685ce7f7e6) How about financial repression, implied tax hikes, partial default on debt, inflation, and then...what...? "National sovereignty"? "Call the opponents fascists"? Avoid "austerity" by confiscating the resources up front? Where is the part of the picture where the economy starts producing more goods and services? Sad.
+3. [New Biblical papyri?](https://marginalrevolution.com?action=user_content_redirect&uuid=79588aa2993b88dd74e14cff16f2f45ae664a82a8039a79dad8ecfeca22b81c0&blog_id=42693868&post_id=94302&user_id=262258391&subs_id=225460721&signature=232ce11c6c778787012b442859fbb2d4&email_name=new-post&user_email=ishan.mail@gmail.com&encoded_url=aHR0cHM6Ly94LmNvbS9Qcm9mVENTY2htaWR0L3N0YXR1cy8yMTI3NDc5NDAzODE1MDkyMjg4&email_id=408219f0609f558e40a1c8685ce7f7e6) Mostly scraps though?
+4. [Famous economist writes with AI?](https://marginalrevolution.com?action=user_content_redirect&uuid=b063ebc43e21e66594073e32e89e3f898c11c68fbbbb3365400d889362368b1f&blog_id=42693868&post_id=94302&user_id=262258391&subs_id=225460721&signature=a3b3270911fcef8b772c7956b9865c4c&email_name=new-post&user_email=ishan.mail@gmail.com&encoded_url=aHR0cHM6Ly94LmNvbS9oYWdlcnR5bncvc3RhdHVzLzIxMjc0NDYwMTY1ODg5NzI0MzY/cz02MQ=&email_id=408219f0609f558e40a1c8685ce7f7e6)

@@ -1,0 +1,11 @@
+---
+id: "1a249d31f92d2184"
+subject: "Incentives matter, installment #1637"
+from: "Marginal REVOLUTION <donotreply@wordpress.com>"
+to: ""
+date: 2026-12-06 05:28:21
+labels: ["CATEGORY_PERSONAL", "INBOX", "Tyler Cowen", "UNREAD"]
+label_ids: ["CATEGORY_PERSONAL", "INBOX", "Label_2466199532210586699", "UNREAD"]
+---
+This paper examines the association between judges’ financial holdings and the outcome of legal cases. Using novel data on financial disclosures of judges and the civil case information of public firms across district courts in the United States between 2000 and 2021, we document multiple instances in which judges fail to recuse themselves from cases where they hold common stock in one of the parties. We find evidence that judges appear to rule more favorably when deciding over conflicted cases than when deciding over unconflicted ones. We also find that investors are positively surprised by these outcomes, as reflected by stock returns to case outcomes. The 2017 electronic disclosure reform, which made judicial financial holdings more accessible, significantly increases judges’ recusals and attenuates investor surprise. Collectively, our results provide the first large-scale evidence of the relation between judges’ financial holdings and case outcomes.
+That is from [a recent paper](https://marginalrevolution.com?action=user_content_redirect&uuid=e3ca4faabfec259806972b131f9d378cf2de57f085234c2e8d565aa2d3ca5fc2&blog_id=42693868&post_id=94332&user_id=262258391&subs_id=225460721&signature=eac42df5588e4f081666acb89b5fbec9&email_name=new-post&user_email=ishan.mail@gmail.com&encoded_url=aHR0cHM6Ly93d3cuc2NpZW5jZWRpcmVjdC5jb20vc2NpZW5jZS9hcnRpY2xlL2Ficy9waWkvUzAxNjU0MTAxMjYwMDA5MzU&email_id=ca42f3404899ed2ec38dab7836707f09) by Tuhin Narit, Sunil Parupati, Jedson Pinto, and Gil Sadka. Via the excellent [Kevin Lewis](https://marginalrevolution.com?action=user_content_redirect&uuid=803ef4e29f6397fc30210890f747d5272c95afa4c2617c475d5ce90d25eef4de&blog_id=42693868&post_id=94332&user_id=262258391&subs_id=225460721&signature=d441ff0fcd33b834f7f07f704305a9e4&email_name=new-post&user_email=ishan.mail@gmail.com&encoded_url=aHR0cHM6Ly93d3cubmF0aW9uYWxhZmZhaXJzLmNvbS9ibG9nL2RldGFpbC9maW5kaW5ncy1hLWRhaWx5LXJvdW5kdXAvcGFydHktZmF0aWd1ZQ=&email_id=ca42f3404899ed2ec38dab7836707f09).

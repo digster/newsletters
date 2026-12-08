@@ -1,0 +1,10 @@
+---
+id: "1a233a9ec9a7d8ff"
+subject: "Worlds"
+from: "Rohit from Strange Loop Canon <strangeloopcanon@substack.com>"
+to: ""
+date: 2026-12-01 22:11:28
+labels: ["CATEGORY_PERSONAL", "INBOX", "Rohit Krishnan"]
+label_ids: ["CATEGORY_PERSONAL", "INBOX", "Label_1252635358750540655"]
+---
+I have been wanting to build worlds for as long as I can remember. Until very recently, though, it was really hard to build worlds because anything that you create just did not have enough verisimilitude to be realistic or to be interesting. Both of which are important. But since we got LLMs, I have been building worlds and simulations in order to both try and understand the world around us and also explore and do something that I’ve been calling Synthetic Economics. Back in the day when I did my econ masters, one of the things that attracted me was the fact that it purported to say something important about the world, and one of the things that frustrated me is that it is incredibly difficult to make empirical claims because you only had one world. Even outside, I always wondered why people did not use more simulations, or even war games, to try and understand the world. Now, at least in the microcosm we get to create little worlds with these models, and writing about it here. And so over the last years, I have built little towns, committees, companies, markets, experimenting with multi-agent simulations, trying to create a a framework around how we should think about agents and agent swarms now that these things are more reality. And these models are quite weird! They are so similar to humans in some ways but also extremely dissimilar in others. Until we understand them, we have scant hope of using them properly, much less governing them. Therefore, presenting, You're currently a free subscriber to |

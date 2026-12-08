@@ -1,0 +1,10 @@
+---
+id: "1a22d687f17f1027"
+subject: "Submit a book review to Works in Progress"
+from: "Works in Progress <worksinprogress@substack.com>"
+to: ""
+date: 2026-11-30 17:01:04
+labels: ["CATEGORY_PERSONAL", "INBOX", "UNREAD", "Works in Progress"]
+label_ids: ["CATEGORY_PERSONAL", "INBOX", "UNREAD", "Label_1644361085112560554"]
+---
+We are interested in publishing book reviews. We have published a few before, We are open to a number of different formats but we imagine the paradigm example will be essay-length, will review a non-fiction book, and will aim to give the reader the primary argument of the book and many of its most interesting facts. It is often said that a lot of books should be articles (and a lot of articles should be tweets), so think of this exercise as a way of turning a book into the article it was always meant to be. Top reviews will often give the reader an extra opinion on top of the book, perhaps speculating how an old book is relevant to the modern day or suggesting ways in which you think the thesis is weak or over stated. Two of our favorites are We are cautiously interested in publishing reviews of things that are not non-fiction books. For an example of this done very well, check out the Anthropocene Reviewed, If you’re interested in participating, please submit your review to us by Monday, 4th January 2027. It should be about 3,000 words long but we will consider reviews of up to 5,000 words long. Please include all the links, images, and data visualizations that you would like to include in the final piece. We will pay $2000 for any review that we publish. You can submit your book reviews If you have any questions or would like to discuss your review before submitting, email me at We will not reply to any submissions that are even partly AI generated. |

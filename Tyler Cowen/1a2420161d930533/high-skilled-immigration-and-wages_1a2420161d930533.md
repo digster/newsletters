@@ -1,0 +1,17 @@
+---
+id: "1a2420161d930533"
+subject: "High-skilled immigration and wages"
+from: "Marginal REVOLUTION <donotreply@wordpress.com>"
+to: ""
+date: 2026-12-04 17:01:54
+labels: ["CATEGORY_PERSONAL", "INBOX", "Tyler Cowen", "UNREAD"]
+label_ids: ["CATEGORY_PERSONAL", "INBOX", "Label_2466199532210586699", "UNREAD"]
+---
+[From Adam Ozimek and Jiaxin He](https://marginalrevolution.com?action=user_content_redirect&uuid=656a863a7645cb5387f37e2e5ae002b20fa4aaf9f6d544796878cc7d932e28f8&blog_id=42693868&post_id=94322&user_id=262258391&subs_id=225460721&signature=641503f61a4cfe511d33c1b5b1b2aead&email_name=new-post&user_email=ishan.mail@gmail.com&encoded_url=aHR0cHM6Ly9laWcub3JnL2NvbXBldGluZy13aXRoLXNraWxsZWQtaW1taWdyYW50cy8&email_id=d499d1016b6a16af8f6656b77fe2ad18):
+George Borjas is out with
+[a new paper]in which he claims,[once][again], to find a negative effect from high-skilled immigration. This time he alleges that temporary skilled workers like H-1B visa holders have caused native workers’ wages to fall.We have
+[written]before that skilled workers at the top of America’s income distribution should have to compete — whether they are native-born or immigrants — and that this competition is good for U.S. workers overall. So why do we object to a study that purports to show the effects of that competition?We object because the study is filled with flaws. Its problems range from the conceptual to the econometric to basic data issues. We identify seven model issues that are either outright errors or are vulnerable to robustness tests. Across 128 possible combinations of model specifications, inclusive of Borjas’s original design, the results of his 60-cell model are significant and negative only three times; they are positive and significant once; and they are insignificant 124 times. Utilizing Borjas’s proposed p-value correction, the results of the 60-cell model are never negative and significant and the results of the 30-cell model are negative and significant only three times out of 128.
+Among the issues are that Borjas includes in his regressions native-born workers who are currently enrolled in school. He also fails to account for the steeper age profile of earnings for advanced-degree holders and drops from his analysis top earners — workers who happen to be disproportionately in the groups more exposed to his measure of skilled-immigrant competition.
+Perhaps the most misleading conclusion is the claim that real wages for skilled natives competing with temporary foreign labor actually fell from 2012 to 2024. This result is created by the same data errors that mar his regression models.
+In this analysis we will review these problems, and explain how we should actually think about the effect of high-skilled immigrants on native wages.
+Here is [a comment from Adam](https://marginalrevolution.com?action=user_content_redirect&uuid=84686d7554e644d60db67c1246752621df06909e0a895f90033eb75abcdeabee&blog_id=42693868&post_id=94322&user_id=262258391&subs_id=225460721&signature=ba7d304cfac4e1406e35f4be291b6d8c&email_name=new-post&user_email=ishan.mail@gmail.com&encoded_url=aHR0cHM6Ly94LmNvbS9Nb2RlbGVkQmVoYXZpb3Ivc3RhdHVzLzIxMjg1MDE1ODQ4NTQxMzkzMjU/cz0yMA=&email_id=d499d1016b6a16af8f6656b77fe2ad18).

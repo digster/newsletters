@@ -1,0 +1,22 @@
+---
+id: "1a220c378022452e"
+subject: "Disempowerment vs. net disempowerment"
+from: "Marginal REVOLUTION <donotreply@wordpress.com>"
+to: ""
+date: 2026-11-28 06:06:50
+labels: ["CATEGORY_PERSONAL", "INBOX", "Tyler Cowen", "UNREAD"]
+label_ids: ["CATEGORY_PERSONAL", "INBOX", "Label_2466199532210586699", "UNREAD"]
+---
+Here was my prompt:
+There are many discussions of "disempowerment" as a result of strong AI, and of whether humans "lose control" or agency. Do any of these discussions offer specific, detailed comparisons of how strong AI also may empower humans? Do they have any specific consideration, working through some examples and details, of the "net empowerment effect," namely whether the empowering functions of AI are more important than the disempowering functions? Please give me specific citations of what comes closest to this, or can it be found at all?
+Here is a brief summary:
+But my impression from searching the literature is that systematic analysis of the net empowerment effect of very powerful AI remains surprisingly underdeveloped, especially relative to the volume of work on disempowerment.
+The main example they give, [by Bentham’s Bulldog and John Halstead](https://marginalrevolution.com?action=user_content_redirect&uuid=ddd2cde5e120dab3459f04180e6b55edc49c12aab380a2b85dc1f16440ef6e1a&blog_id=42693868&post_id=94269&user_id=262258391&subs_id=225460721&signature=94e31558fefc175b6ae292f10b4ac307&email_name=new-post&user_email=ishan.mail@gmail.com&encoded_url=aHR0cHM6Ly9iZW50aGFtcy5zdWJzdGFjay5jb20vcC9hLWNyaXRpcXVlLW9mLWdyYWR1YWwtZGlzZW1wb3dlcm1lbnQ/dXRtX3NvdXJjZT1jaGF0Z3B0LmNvbQ=&email_id=9cc3e41f4250214bf4e501ba1d216303), largely argues against the likelihood of net disempowerment.
+The best academic example GPT has "...recognizes that establishing the prospect of extraordinarily powerful AI is not sufficient to establish the prospect of human disempowerment."
+Read [the whole GPT answer](https://marginalrevolution.com?action=user_content_redirect&uuid=3ba9a38eaaf455304a22b0257474e7a4c9c275082bc42f04718f298659cab332&blog_id=42693868&post_id=94269&user_id=262258391&subs_id=225460721&signature=e60c1d1266e1b22891804c612ff160f8&email_name=new-post&user_email=ishan.mail@gmail.com&encoded_url=aHR0cHM6Ly9jaGF0Z3B0LmNvbS9zL3RfNmIwNzkzOGVmOTQ4ODE5MWI1ZDk5MTlkMGRmZWNmN2Q&email_id=9cc3e41f4250214bf4e501ba1d216303) yourself. I will repeat my general claim that the disempowerment critiques of strong AI are long on emotion and short on social science, marginal thinking, and comparative analysis. The beast that disempowered me from writing all of this blog post myself seems to agree. And that same beast offers some very nice general remarks:
+I would particularly like to see a treatment of the general-equilibrium effects of AI on the power of humans over other humans. Much of what currently limits human agency is not the absence of cognitive abilities per se, but dependence on other people who possess scarce cognitive abilities.
+Furthermore, many disempowerment scenarios seem to assume that AI capabilities will continue improving while the technologies available to humans for controlling, monitoring, bargaining with, and directing those AIs remain comparatively static. Why should that be the appropriate default assumption?
+The strongest counterargument is that empowerment might be temporary and revocable, whereas eventual disempowerment might be irreversible. That asymmetry deserves serious consideration, but it too requires explicit modeling rather than simply counting the decisions delegated to machines.
+Amen.
+And do keep in mind the comparative analysis. The same assumptions that get you disempowerment from AI (e.g., mental laziness) also tend to get you disempowerment from growing wealth, albeit at a likely slower pace. The marginal increase in disempowerment, should the risks of AI lead us to fall into that path, may not be so great in the longer term? Maybe so, but that is not a question you see being raised very often.
+Seb Krier has [some characteristically excellent remarks](https://marginalrevolution.com?action=user_content_redirect&uuid=e2d3d2c1b8633d13f5141c4f758cc6a0ad3896d5127ce4912d05d09444ec2e99&blog_id=42693868&post_id=94269&user_id=262258391&subs_id=225460721&signature=462d9787a8c4f6a59bfa548ab17c9333&email_name=new-post&user_email=ishan.mail@gmail.com&encoded_url=aHR0cHM6Ly94LmNvbS9zZWJrcmllci9zdGF0dXMvMjEyNjQ2NjY0MTM4NzAwMzk4MT9hPXBSOEJDMVQ2SWdELTVZU2NPVlkmcz02MQ=&email_id=9cc3e41f4250214bf4e501ba1d216303).

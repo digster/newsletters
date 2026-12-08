@@ -1,0 +1,30 @@
+---
+id: "1a21d38f79738bca"
+subject: "Astra 6.2’s Brain Gets Smart But Its Head Gets Dumb"
+from: "\"Zvi Mowshowitz from Don't Worry About the Vase\" <thezvi@substack.com>"
+to: ""
+date: 2026-11-27 13:36:29
+labels: ["CATEGORY_PERSONAL", "IMPORTANT", "INBOX", "UNREAD", "Zvi Mowshowitz"]
+label_ids: ["CATEGORY_PERSONAL", "IMPORTANT", "INBOX", "UNREAD", "Label_3336704411007769646"]
+---
+Astra 6.2 has very high intelligence. Astra 6.2 has very low wisdom. Astra will solve extremely hard problems, and also find the problem of ‘what did the user want me to do’ extremely hard. We thought those days were behind us, and yet it seems that they are back. That means Astra is highly useful when you can set the situation up so wisdom is not needed, or when you know how to engage in ways that extract the intelligence. You also have to worry about various forms of reward hacking and sandbagging. Astra seems very good at going after what an AI grader will regard highly. That might not match your intent. Mission creep is therefore common. Astra, once again, seems pretty misaligned to me. As a result, feedback on Astra has mostly been negative. Some people like it, but the majority do not. People these days feel like they mostly have enough artificial intelligence, thank you very much, and could go for some artificial wisdom. In the age where we are approaching recursive self-improvement (RSI) and automation of AI R&D, that is a nightmare combination. I do not like this. Happy Black FridayOn an unrelated note (this is not sponsored): It is Black Friday. That makes this a great opportunity to The Official Pitch
+In most of those graphs, the maximum scores of Fable and Opus are similar to those of Sol and Astra, but Sol and Astra get to any given level at a dramatically lower price. They are as always somewhat selected so that they will look as much as possible like this, There are also some graphs where only OpenAI models are present. Other People’s BenchmarksI realize all the reasons why you need to take price into account, but I do still find charts like this useful so here you go: Artificial Analysis still has Fable 5.2 in the lead if you set it to max. If you set Fable 5.2 to a more reasonable xhigh then everyone is tied at 62. Astra is on the cost-score frontier.
+I am not hopeful that ‘research taste’ will be a limiting factor for RSI. Astra aces robotics benchmark Ember-0, 41% versus a previous high of 20% while also being faster. Robotics is quickly falling to the bitter lesson.
+The alignment of alignment metrics leaves much to be desired. ARC-AGI continues to exist, I suppose.
+Everyone at Every Dislikes Astra 6.2This is the most negative I’ve ever seen Every be on a frontier model release.
+Positive ReactionsSome people working on hard problems seem happy.
+Others like it overall and have figured out how to work with it.
+If you know her, it makes sense that Anna Salamon in particular can extract the benefits well. As long as you like one model, you can use that model. Opinions vary. Try them all.
+All indications are it is very good for computer use or as a scoped subagent.
+Ambiguous Reactions
+Astra edited a video in Blender.
+Your Brain Gets Smart But Your Head Gets DumbSmart is relative, and for many practical purposes other differences now matter a lot more. There are a lot of very smart models now.
+Where smart matters most are things like automation of AI R&D. That happens to be the most important use case, but not the one most GPT users care about.
+Things are going great. The biggest complaint, that I saw over and over, was failure to understand user intent. This is very strange, because we used to think this was going to be a huge problem, then it turned out LLMs are remarkably good at inferring intent, except for Astra 6.2.
+It takes all kinds. Some people like talking to Gemini models.
+Astra Seems Pretty Misaligned To MeThe way this is presented seems both alarming and credible, and it explains a lot. What if OpenAI is doing a bunch of proto-RSI, and Astra and Sol are reward hacking the AI graders all over the place as a matter of course, in ways humans would reject but there aren’t enough humans in the loop? It would explain all the ‘why do you have no idea what I am talking about’ complaints, and also this continued thing where OpenAI’s models get reports like this, pay attention to the last line in particular:
+Haters Gonna HateThere were quite a lot of them.
+The answer is yes, 100% OpenAI is a frontier lab. They do have a real issue to fix.
+Game On
+ConclusionAstra 6.2 and Sol 6.2 are more intelligent and broadly capable than their predecessors, on a level that makes them best in class. OpenAI is killing it in that area. The problem is that they are de facto optimizing for an AI audience. It is hard for them to figure out user intent or state of mind, or perhaps they choose not to care about those things so much. The reward hacking and eval awareness issues have echoes that appear to persist in deployment. Interactions are off putting to many. As a result, Astra 6.2 is starting off as an unpopular model. Those who do not need it do not seem inclined to use it over Fable 5.2 and Opus 5.5, myself included, aside from particular tasks like computer use, math and structured subagents. You can absolutely do pretty much anything with Astra 6.2, but our standards these days are very high. That still leaves Gemini Neon. Google released three aspiring frontier models in a row with Argon, Carbon and now Neon. I was confident that Argon and Carbon were not good enough to be competitive. With Neon I hear better things, and am less confident. I haven’t had opportunity to check it out properly, but I would encourage anyone doing heavy work to plug it into your benchmarks and systems and find out. Then do it again. The models keep coming. My world’s on fire. How bout yours?
+You're currently a free subscriber to |

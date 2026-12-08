@@ -1,0 +1,45 @@
+---
+id: "1a243d939b3f2efd"
+subject: "One RBI hike. Different people. Different outcomes"
+from: "The Ken <info@the-ken.com>"
+to: ""
+date: 2026-12-05 01:37:18
+labels: ["CATEGORY_PERSONAL", "INBOX", "The Ken", "UNREAD"]
+label_ids: ["CATEGORY_PERSONAL", "INBOX", "Label_8244464457792971031", "UNREAD"]
+---
+|
+|
+The Connection
+Sat, 05 Dec 26
+Multiple stories, multiple perspectives, one theme worth your time—every week.
+Good Morning Ishan,
+(This newsletter is now The Connection, not The Collection. A collection is just a list on a shelf, but connections are arguments.) Here’s one:
+All this talk of “gerrymandering” lately got me thinking about the word’s origin story. Apparently, a newspaper once drew a politician’s oddly shaped district as a salamander, and the name stuck. The point of it, though, is that the same voters can get a very different result depending on where the lines are drawn.
+That reminded me of the term “Hobson’s choice”. A stable-keeper who would let you hire any horse so long as it was the one nearest the door. The two words, in my opinion, describe the central bank’s decision on Friday. A number was set in a place, and what it means for anyone depends on which district they live in. In some of them, they get the horse nearest the door. Indulge me.
+On Friday, the Reserve Bank of India raised its repo rate by 50 basis points, to 6%, two months after a 25-basis-point hike. Retail inflation was 6.1% in October, above the RBI’s 6% ceiling, and the bank expects it to stay near or above that for three more quarters. That makes 75 basis points in two months, which undoes three-fifths of the 125 basis points the RBI cut last year.
+But the repo rate is what the RBI charges banks for lending to them. You are probably not a bank. So, what matters to you is how that decision travels through the financial system and reaches your pocket. And that depends on the kind of borrower, saver, or investor you are. Here are five people, each in a different financial district. I have made them up; the numbers are illustrations, not forecasts.
+She has a Rs 50 lakh floating-rate home loan, linked to an external benchmark that moves with the repo rate. Seventy-five basis points on Rs 50 lakh is Rs 37,500 a year, or about Rs 3,100 a month in extra interest. That is a simplification: it holds the outstanding loan at Rs 50 lakh, and it will shrink as she repays. It also assumes the full increase reaches her loan. For loans of this kind, changes are passed on at the next scheduled reset, so when she sees it depends on her loan terms.
+The lenders themselves move faster. After October’s hike, PNB, Indian Bank, and Bank of Baroda raised their lending rates within hours. That was October. It’s yet unclear what lenders will do after Friday’s decision.
+Hers is the district where the RBI’s number counts for most, and where it is likeliest to show up in her EMI.
+He has Rs 10 lakh in a fixed deposit at 6.8%, roughly the top rate Kotak was offering in November (for a particular tenure, not every depositor’s rate). That is Rs 68,000 a year. After tax at 31.2% (the top slab, with cess, and no surcharge), he keeps about Rs 46,800. Inflation of 6.1% is the rise in the price of a representative basket, not necessarily the rise in his own costs, but as an illustration it would take about Rs 61,000 of purchasing power off Rs 10 lakh over a year. So he is about Rs 14,000 behind, which is what he pays for the safety of a fixed deposit.
+You might think banks would pay him more. They need his money: RBI data for 15 November shows bank credit growing 19.3% year on year and deposits 16.4%, a 2.9-percentage-point gap. A year earlier it was about 1.2. And banks did raise deposit rates after October, but selectively. Reports on 12 November said that HDFC Bank had raised some tenures by up to 50 basis points, ICICI Bank and Bank of Baroda by 10 each, and Canara by up to 15. Over the same period, banks raised their MCLR by 5 to 20 basis points. Lending rates moved first and by more. Banks, it turns out, are quicker to charge than to pay: they earn the spread on a loan and owe it on a deposit, so one moves with more enthusiasm than the other.
+The Ken has seen this before. Rounak wrote in December 2022, when rates were last rising, about a deposit war as credit outpaced deposits. Two years later, Seetharaman found that deposits had trailed loans for about 30 months, as households moved their savings towards equities, and that SBI’s new chairman had no clear way to stop it.
+With rising interest rates and looming job losses, three young fintechs—Multipl, Hubble, and Tortoise—are pitching save now, buy later as the way forward for a range of purchases. But this is something banks have tried in the past, without much success
+No one knows how, or if, they can stop depositors fleeing for the stock market
+Her situation is the strangest, because the RBI’s decision is irrelevant to her and she is doing fine. Her rate is 7.1%. That is Hobson’s choice in its purest form: the government sets it, not the RBI, and she can take it or leave it. For October–December, the government left small-savings rates unchanged. Her interest is also tax-free, so 7.1% beats the depositor’s taxed 6.8%.
+The reason she is insulated is that nothing mechanically connects her rate to the repo rate. Anand pointed this out in May 2022, a week after the RBI’s surprise 40-basis-point hike. Small-savings schemes are supposed to track government bond yields, he wrote, but the government had not followed that formula, and their rates were unlikely to rise at the next reset. The formula, in other words, is a suggestion.
+In July 2025, Archishma found that the tax changes meant to help fixed deposits had instead sent investors to arbitrage funds, which is a thing that happens when a government tries to steer money with the tax code.
+The RBI hiked interest rates last week. While your loans will get costlier, your bank deposits are about to earn you more money. But if you’re an investor in a small savings scheme, like the PPF or the NSC, you may not see much of it. Here’s why.
+The government’s budget tax revisions were supposed to help fixed deposits grow. But investors found a loophole to divert money into funds that rely on market arbitrage
+This is where the RBI’s number stops mattering. Suppose he borrows Rs 10,000 from an RBI-licensed lender whose policy allows an annualised rate of 600%. If he were charged that rate for a year, the interest would be Rs 60,000. In practice, what he pays depends on the repayment schedule, the tenure and the fees. But the repo rate has gone from 5.25% to 6% in two months, and it is hard to see how it matters to a rate like that.
+Mutasim’s July story found some NBFCs offering unsecured personal loans at annualised rates of 600% or more, set by their own boards, and the headline calls the rate “board-approved, ’reasonable’, and perfectly legal”, which is a lot of work for the word “reasonable”. The story’s standfirst says the RBI chose not to set a ceiling on interest rates. The RBI’s own assessment on Friday is that banks and NBFCs remain financially sound.
+The RBI chose not to set a ceiling on interest rates. Now, NBFCs want to see just how far they can push it
+The RBI does have a say in who lends and how, which is a separate matter from pricing. In August, Sarthak’s story argued that the RBI’s revolving-credit rule treats every NBFC like a bad lender.
+Bajaj Finance and Tata Capital could lose a lucrative lending tool. But the central bank has another option
+Her broker has offered her a loan to buy more stock. This has been a staple for brokers for as long as there have been stocks. In April, Aakriti’s story looked at how Groww and Angel One had started pitching exactly that.
+Whether a higher repo rate changes what she pays depends on who is lending the money and how the loan is priced. A repo hike does not automatically lift every loan linked to the stock market, and the people setting its price are not the ones on the MPC.
+Sebi’s F&O clampdown is pushing brokers into margin lending. It’s not exactly low-risk for investors
+The thing about a single number is that it doesn’t come with a district of its own. The home-loan borrower will probably see her costs rise at the next reset while the depositor may get a fraction of the increase, eventually. The PPF holder, same as the last quarter, gets the horse nearest the door. The NBFC borrower may barely notice it, though, while the investor borrowing to buy shares may find the cost of leverage rising… depending on who is financing it.
+Nobody here is gerrymandering anything, to be clear. The districts were drawn by banks and non-banks, and the government for their own reasons.
+RBI’s stance is still “calibrated tightening”, so there may be more to come.
+If you borrowed or put money into a fixed deposit after the October hike, I would like to know what rate you were quoted. Write to me at sumit@the-ken.com.

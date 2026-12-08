@@ -1,0 +1,16 @@
+---
+id: "1a23013263a99357"
+subject: "AI is about to expose you"
+from: "Marginal REVOLUTION <donotreply@wordpress.com>"
+to: ""
+date: 2026-12-01 05:28:10
+labels: ["CATEGORY_PERSONAL", "INBOX", "Tyler Cowen", "UNREAD"]
+label_ids: ["CATEGORY_PERSONAL", "INBOX", "Label_2466199532210586699", "UNREAD"]
+---
+That is the title and theme of [my latest Free Press column](https://marginalrevolution.com?action=user_content_redirect&uuid=8ff991f31edd975db15a12429d781964c4bd9e9582f2617f644764125acaaad9&blog_id=42693868&post_id=94298&user_id=262258391&subs_id=225460721&signature=77deacbce25ac65f3c2f89cc8f0e5ffb&email_name=new-post&user_email=ishan.mail@gmail.com&encoded_url=aHR0cHM6Ly93d3cudGhlZnAuY29tL3AvdHlsZXItY293ZW4tYWktcHJpdmFjeS1jeWJlcnNlY3VyaXR5P3RhaWQ9NmIwY2RjNjdlYTNlNWUwMDAxZTFmY2Q1JnV0bV9jYW1wYWlnbj10cnVlYW50aGVtJnV0bV9tZWRpdW09c29jaWFsJnV0bV9zb3VyY2U9dHdpdHRlcg=&email_id=6da240d549446707bc0deb48ae2fe65b), here is one excerpt:
+Many people are revealed by their AI usage not to be frauds but simply lazy. They use it to do their homework or work assignments, or to figure out problems they ought to think about a bit first, even if they would have ended up resorting to the AI in the final analysis. They often decline to revise or even check the AI’s output, which suggests that they only ever cared about submitting work that is passable. If you hang out with these AI users for a while, this side of their character will reveal itself pretty quickly.
+I am struck by the story of Kyle, recently
+[profiled by][The New York Times]. He has a good job and is tall, yet he has not been able to find a suitable mate in New York City. He has taken to secretly recording his dates and asking AI to analyze the transcripts, and to suggest improvements in his banter. Call me judgmental, but I think I already know what is wrong with him...If you watch how a friend or acquaintance uses an AI, you will rapidly learn which of them are most curious. Who are the ones asking it about the history of the place you are walking through, or the architectural styles of the buildings in front of you? Pretty quickly, you can learn what a person really wants to know about. With most of my friends, I find the answer is pretty heartening.
+Of course, you also can learn which friends are determined to prove you wrong, depending on how often they run your statements through the AIs. You can think of them as the “know-it-alls,” except (sadly) they are not the ones who know it all. They just enjoy delivering the message that you have failed in some manner.
+The revealing quality of AI works as follows. Large language models know much, much more than we do. From a purely intellectual point of view, it is like having a magic genie at your disposal. You are given free intellectual rein, and it is hard to avoid showing the world what it is you really care about. What are your wishes from the genie? That is a wonderfully revealing question, but of course it is also fraught with danger. For the first time ever, we are watching people we know interacting with this magical genie. It will respond to just about any question you might pose to it, and so a moral and intellectual mirror of sorts is held up to all of us.
+Recommended, and I did not even get into AI psychosis as a topic, rather focusing on personal AI use.
