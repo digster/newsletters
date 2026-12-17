@@ -1,0 +1,13 @@
+---
+id: "1a256323a55a1f38"
+subject: "Not the worst news"
+from: "Marginal REVOLUTION <donotreply@wordpress.com>"
+to: ""
+date: 2026-12-08 15:07:41
+labels: ["CATEGORY_PERSONAL", "INBOX", "Tyler Cowen", "UNREAD"]
+label_ids: ["CATEGORY_PERSONAL", "INBOX", "Label_2466199532210586699", "UNREAD"]
+---
+Productivity trends are especially important to view over the longer-term, nonetheless:
+U.S. nonfarm business labor productivity grew at a 4.9% annualized rate in the third quarter of 2026, revised sharply up from the initial 3.6% estimate, according to the
+[Bureau of Labor Statistics].
+Here is [the link](https://marginalrevolution.com?action=user_content_redirect&uuid=d0277acd591cb8d6dd0345d2204e20dd3ab9abec53f3170877cb3eaa345b4ec0&blog_id=42693868&post_id=94354&user_id=262258391&subs_id=225460721&signature=f40100f35c4cc06b3d5156145f8ba9fe&email_name=new-post&user_email=ishan.mail@gmail.com&encoded_url=aHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS9zZWFyY2g/cT11LnMuK3Byb2R1Y3Rpdml0eSZzY2FfZXN2PTAwMDIyYTg5MzQ5ZjliYzYmc3hzcmY9QUtMNXlEaTdXU0hpVjlwRGFyMnphRGEzODhTcjVSMjVhdyUzQTE3OTY3NDIxMzgwNTQmc291cmNlPWhwJmVpPS1oc1lhN0E0NGEzazJnXzFwY1dSQWcmaWZsc2lnPUFIU0lORmNBQUFBQWF4Z3FDZ0RFLWRaQ3RtWUlWRVFSRjB0SUljQ1R2cDljJnVhY3Q9NSZvcT11LnMuK3Byb2R1Y3Rpdml0eSZnc19scD1FZ2RuZDNNdGQybDZJaEYxTG5NdUlIQnliMlIxWTNScGRtbDBlVElGRUFBWWdBUXlCUkFBR0lBRU1nSVFKaklMRUFBWWdBUVlpZ1VZaGdNeUN4QUFHSUFFR0lvRkdJWURNZ1VRQUJqdkJUSUZFQUFZN3dVeUNCQUFHSUFFR0tJRU1nVVFBQmp2QlVqeEpGQUFXSVFWY0FCNEFKQUJBSmdCbGdHZ0FmUU5xZ0VFTnk0eE1MQUJBTGdCQThnQkFQZ0JBWmdDRWFBQzZRN0NBZzRRTGhpQUJCaXhBeGpIQVJqUkE4SUNDQkFBR0lBRUdMRUR3Z0lMRUFBWWdBUVlzUU1ZZ3dIQ0FoRVFMaGlBQkJpeEF4aURBUmpIQVJqUkE4SUNDeEF1R0lBRUdNY0JHTkVEd2dJSUVBQVlnQVFZdEFmQ0FnVVFMaGlBQk1JQ0RoQXVHSUFFR0xRSEdNY0JHTkVEd2dJT0VDNFlnQVFZeHdFWXJ3RVlqZ1hDQWdnUUxoaUFCQmkwQjVnREFPSURCQmdBSUYzaUF3UVlBQ0JlNGdNRUdBQWdYLUlEQkJnQUlHRGlBd1FZQUNCaDRnTUVHQUFnWXBJSEJEWXVNVEdnQjdMS0FiSUhCRFl1TVRHNEIta093Z2NKTUM0M0xqa3VNQzR4eUFkUGdBZ0Imc2NsaWVudD1nd3Mtd2l6&email_id=9d0bfc0a13eaf134710efca7ccf004be).

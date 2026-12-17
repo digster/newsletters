@@ -1,0 +1,10 @@
+---
+id: "1a25cd91f94f1a8f"
+subject: "Mind Wide Open: Episode One Of The Merge"
+from: "Core Memory  <ashleevance@substack.com>"
+to: ""
+date: 2026-12-09 22:07:32
+labels: ["Ashlee Vance", "CATEGORY_PERSONAL", "INBOX", "UNREAD"]
+label_ids: ["Label_4216359091400734623", "CATEGORY_PERSONAL", "INBOX", "UNREAD"]
+---
+We have just released Episode One of a new documentary series called The Merge. Over the past two years, we’ve been filming inside Neuralink and with its patients across the country. The result is a series that captures how brain implants work and how they’re already changing people’s lives. It also raises questions about the future union of humans and machines, and of brains and artificial intelligence coming together. The second episode in the series will be released next week. These films arrive in partnership with LIFE, which has come back to the world in style. I LIFE was kind enough to throw a lovely premiere event for The Merge earlier this week at the Industrial Light & Magic screening room in San Francisco. Karlie Kloss (the LIFE boss), Priscilla Chan and Dylan Field turned up, along with some other fancy names from the tech, media and film worlds. So too did many Core Memory friends. I quit my job at Bloomberg two years ago to start Core Memory, and the Neuralink series was the first major thing we started filming. It’s thanks to the support from our subscribers here that we’ve been able to fund this type of work and to tell stories in the way we think they should be told. Few people in media have this luxury, and we cannot thank you enough for your support. We hope the quality of the storytelling in the films makes you feel as proud as we do. If you’re a regular visitor to Core Memory and not an active subscriber, please consider chipping in so that we can keep producing more of what you all love. Hopefully, you enjoyed this story. If so, please share it and subscribe to Core Memory. We want to do more of this for you and need your help. Thanks! |

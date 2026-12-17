@@ -1,0 +1,14 @@
+---
+id: "1a2695226219ca4e"
+subject: "The internal OpenAI model has studied economics"
+from: "Marginal REVOLUTION <donotreply@wordpress.com>"
+to: ""
+date: 2026-12-12 08:15:20
+labels: ["CATEGORY_PERSONAL", "INBOX", "Tyler Cowen", "UNREAD"]
+label_ids: ["CATEGORY_PERSONAL", "INBOX", "Label_2466199532210586699", "UNREAD"]
+---
+New alignment blog post on update-aware reasoning! We’ve found that an internal OpenAI model sometimes reasons about how its actions during training will shape the behavior of future models, and appears to choose its actions accordingly. Some examples:
+- The model stumbled across a git commit it suspected contained the solution. It decided against reading it, reasoning that if it got rewarded for looking up the answer, future models might learn to cheat.
+- After failing to finish a task, the model explicitly asked us to give it a negative reward so that future models would learn to finish their work.
+- On a multiple-choice question, the model wondered whether it could get the right answer by picking the option most similar to all the others. To test this theory, it went back through its first ten messages to see how quickly the idea had occurred to it. It reasoned that if the idea had occurred to it immediately, it had probably been rewarded for doing this before.
+Here is [the link from Marcus Williams](https://marginalrevolution.com?action=user_content_redirect&uuid=384e6e21de322d62e3580c60fada35f7ad942c65d0307893ce07fafa4f23735d&blog_id=42693868&post_id=94356&user_id=262258391&subs_id=225460721&signature=9df6e69116ceeac25b890c0f0a158c12&email_name=new-post&user_email=ishan.mail@gmail.com&encoded_url=aHR0cHM6Ly94LmNvbS9tYXJjdXNfal93L3N0YXR1cy8yMTMwMzk5OTkyMzkzNDU4MTA4P3M9NDY&email_id=a715c7e336e0a33b3a330fce432f75e0), and here is [the full blog post](https://marginalrevolution.com?action=user_content_redirect&uuid=52ba473955e847b8fdf12109f83e6868f038ae8fab8cff32a23e8bf48ba31293&blog_id=42693868&post_id=94356&user_id=262258391&subs_id=225460721&signature=a446c9d689a14bac67788c847c73c56a&email_name=new-post&user_email=ishan.mail@gmail.com&encoded_url=aHR0cHM6Ly9vcGVuYWkuY29tL3NhZmV0eS1hbGlnbm1lbnQvdXBkYXRlLWF3YXJlLXJlYXNvbmluZy8&email_id=a715c7e336e0a33b3a330fce432f75e0), via [Nabeel](https://marginalrevolution.com?action=user_content_redirect&uuid=303c5f1994d216d3f7e2c3d08627674f6016cff328ee9dad3b12327e354ecb78&blog_id=42693868&post_id=94356&user_id=262258391&subs_id=225460721&signature=d593d4f8cbaf7a6fd236db0ae6b04ef0&email_name=new-post&user_email=ishan.mail@gmail.com&encoded_url=aHR0cHM6Ly94LmNvbS9uYWJlZWxxdQ=&email_id=a715c7e336e0a33b3a330fce432f75e0). As for 6.3, it seems pretty fantastic so far.

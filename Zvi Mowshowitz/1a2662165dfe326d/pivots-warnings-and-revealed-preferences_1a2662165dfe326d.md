@@ -1,0 +1,20 @@
+---
+id: "1a2662165dfe326d"
+subject: "Pivots, Warnings and Revealed Preferences"
+from: "\"Zvi Mowshowitz from Don't Worry About the Vase\" <thezvi@substack.com>"
+to: ""
+date: 2026-12-11 17:23:03
+labels: ["CATEGORY_PERSONAL", "IMPORTANT", "INBOX", "UNREAD", "Zvi Mowshowitz"]
+label_ids: ["CATEGORY_PERSONAL", "IMPORTANT", "INBOX", "UNREAD", "Label_3336704411007769646"]
+---
+The warnings are not getting less ominous, or less timely. We have three new ones worth highlighting: Microsoft via President Brad Smith, former Anthropic employee Gavin Weinberg and most virtuously Eric Steinberger, who has pivoted his entire AI capabilities company going forward, which reportedly could have otherwise raised money at a $10 billion valuation, into AI safety work after reflecting on the lessons of I then look at a very disappointing comment from Anthropic co-founder Daniela Amodei that made the rounds, and take another look at the question of why Anthropic is getting so much more intense hate from all sides. Table of ContentsOminous Warning From Person Leaving AI LabAn ongoing series. If you quit OpenAI, Anthropic or Google DeepMind, and you want to pass along your ominous warning, within reason I will print it in full. So here is the latest such warning, from Gavin Weinberg.
+Pivot!In honor of Eric Steinberger, I am extending the Ominous Warning Rule. If you have the opportunity to raise a lot of money for your AI capabilities company and instead pivot into real AI safety, that also means you have carte blanche and I will post at least the Twitter version of your Ominous Warning in full, and It seems like the least I can do. I am very happy about and excited by this pivot. It shows that yes, you really can make this level of sacrifice. If you don’t? That is a choice. So let’s turn the floor over to Eric Steinberger, who did exactly that, giving up the opportunity to raise funding at a $10 billion valuation.
+I’m highlighting that because it comes from someone whose neolab was just successfully catching up on pretraining, and is obviously true: Regulations, especially those around pacing the frontier or calling for a pause, would help such companies catch up. Back to Eric.
+I am not going to analyze the full blog post or go into the details of his arguments, not because I disagree but because he is primarily aiming to bring new people up to speed, so we’ve gone over most of this territory already. Microsoft Sounds the Alarm
+There is a lot of corporate-speak throughout, making this longer than it needed to be. The core message is good, although it is short of endorsing things on the level of the new Daniela Amodei Downplays Existential Risk Concerns
+Here is the central part of the exchange:
+I wish I believed her that if they can’t build it safety, they’re just not going to do it. I don’t believe that. I believe she is either mistaken or being inconsistently candid. I certainly hope that she is wrong. If she is telling the truth as she sees it, then that is very alarming, as it means Anthropic’s culture has failed. The more I I continue to view statements like this as a really big deal. They are not okay. Even if you parse her statements as technically defensible, the way this is presented is not.
+I don’t think Jeffrey and Brangus are right that Why All the Anthropic Hate?So many different reasons. Some good, such as when they make rhetorical moves like what Daniela Amodei did in the previous section.
+Some not so good.
+When operational excellence exists in some areas but not others, presume this was a choice, even if not made consciously. Eliezer’s point, as then expanded by Janus, is central.
+Catherine Olsson is correct that there is a big disagreement between Eliezer and Dario that is driving how both interpret the overall situation, but Eliezer’s point here is more general. We can observe that Anthropic prioritizes some goals and not others by watching the results, without needing to know exactly why Anthropic chooses to prioritize some goals over others, and without needing to decide if they are right. You're currently a free subscriber to |

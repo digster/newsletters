@@ -1,0 +1,56 @@
+---
+id: "1a267e56601fa4dd"
+subject: "Oyo, Razorpay, Phonepe, and the things companies tell you before an IPO"
+from: "The Ken <info@the-ken.com>"
+to: ""
+date: 2026-12-12 01:36:56
+labels: ["CATEGORY_PERSONAL", "INBOX", "The Ken", "UNREAD"]
+label_ids: ["CATEGORY_PERSONAL", "INBOX", "Label_8244464457792971031", "UNREAD"]
+---
+|
+|
+The Connection
+Sat, 12 Dec 26
+Multiple stories, multiple perspectives, one theme worth your time—every week.
+Good Morning Ishan,
+When Suprita wrote about Prism in July, the company that owns Oyo* had just filed updated draft papers for a Rs 6,650 crore IPO. It was the third time Oyo’s parent had tried to go public, after false starts in 2021 and 2023, so by now an attempt to list is more a habit than a milestone.
+This week Prism opens its IPO and asks for Rs 3,350 crore, half as much, at Rs 12–13 a share. That would feel like a penny stock were it not for the fact that Oyo handed out bonus shares twice in 2025, which makes the share price a poor guide. And the valuation a better one.
+At the top of the band that valuation is about $2.5 billion. It is a third below the $3.8 billion at which a founder-linked vehicle invested in January 2025, and a quarter of the $10 billion Oyo was said to be worth at its 2019 peak. The company made no statements and instead simply filed a smaller issue size in a document its directors are legally answerable for.
+Once known for budget hotels in India, Oyo’s parent, Prism, now owns 40+ brands internationally, thanks to debt-funded purchases. Its IPO wants investors to see a global chain
+It is a long way from 2019, when The Ken wrote that Oyo could list “two or three years down the line” at about $18 billion, and called the whole act startup kayfabe—after the wrestling term for the willing suspension of disbelief. Kayfabe works well enough in interviews. It is much harder to carry into a prospectus, where a misleading line can land the directors in court.
+That is the underrated thing about this season: companies that have never held an earnings call are being made to put in writing much of what one would cover, and I have come to think the document is the better call.
+Ritesh Agarwal of OYO is demonstrating just how the world of performative entrepreneurship works
+An earnings call is a quarterly ritual in which executives use words like “headwinds,” and analysts ask about the metrics the executives chose to show. A private company never has to sit through one. Then it decides to list, and Sebi hands it something worse. A confidential filing, the regulator’s comments, an updated draft open to public comment for at least 21 days, and finally the prospectus.
+Each stage puts numbers on the record, with directors answerable for them. Razorpay filed in June, heard back from Sebi in November and published its draft in December, so it went from six months of silence to one very “long call”.
+Phonepe shows how this works. Its addendum this week reported its first consolidated profit, Rs 201 crore for April to September, and in the same document disclosed an agreement to buy Flipkart Finance for an initial Rs 57 crore, subject to RBI approval. Phonepe applied for its own NBFC licence in 2021 and 2023, and the RBI returned both applications because a related party (Flipkart) had applied for, or already held, the same licence.
+Now it is buying a lender that already has one, from two Flipkart companies. A chief executive would announce the deal on a call, but it would take an analyst three follow-up questions to get the licence history out of the company. But the prospectus already has one paragraph on it.
+Long before Kalyan Krishnamurthy’s resignation, Walmart had set up Flipkart’s first board committees and left the chief off every one of them
+The Walmart-owned fintech’s insurance bet came a cropper. With the imminent cap on UPI market share, Phonepe can’t afford another dud
+What makes the document the better call is that the people writing it are nervous. A company and its directors answer for every word, so a vague risk factor today becomes an exhibit in a lawsuit later, and the lawyers list everything that could go wrong in more detail than any chief executive would.
+Take Prism’s headline numbers. FY26 revenue was Rs 9,360 crore, up nearly 50%, and profit after tax was Rs 994 crore. On a call, that would be the headline, and the tax credit would come up only if an analyst thought to ask. In the document, Rs 678 crore of that profit is a deferred tax credit the company explicitly says “may not recur”. But that calculation, Rs 316 crore profit, is no miracle.
+The geography is another surprise. About 84% of revenue is from outside India, and since late 2024 Prism has owned G6 Hospitality, the parent of Motel 6 and Studio 6. A company that began with budget rooms in Indian cities now owns the American motel chain that leaves the light on.
+Borrowings run to roughly Rs 8,000 crore, which is why Rs 2,510 crore of the Rs 3,350 crore being raised goes to repaying a Singapore subsidiary’s loans. Three-quarters of what new investors put in goes to lenders.
+Oyo tried this in 2022, when an addendum carried a quarterly “adjusted Ebitda” profit and drew public criticism. This time there is far more around the number to check it against.
+Razorpay is the better test, because it has never described itself in public before. Its FY26 revenue was Rs 4,400 crore, up 17%, and its net loss fell to Rs 390 crore, roughly 70% lower than the year before. That flatters it. FY25’s Rs 1,225 crore loss carried Rs 876 crore of exceptional costs, mostly restructuring, which fell to Rs 19 crore in FY26.
+Leave out those one-offs and the FY26 loss is a little bigger, about Rs 373 crore against Rs 349 crore, by my calculations. All of the headline improvement comes from a bad year dropping out of the comparison.
+Razorpay blamed that year on stock-option expenses and the cost of moving its parent to India. The filing is quite explicit: Razorpay “may not achieve profitability in the future”.
+Then, there is the gross profit growth in its core India business, which slowed from 37% in FY25 to 21% in FY26 after the ban on online real money gaming and the RBI’s curbs on rent payments. And that business was 98% of operating revenue in FY26. “Headwind,” anyone?
+Regulators have done this to Razorpay before: the RBI barred it from onboarding new merchants for its gateway from December 2022, as The Ken reported in 2023.
+It has been nearly a year since the central bank restricted the fintech from onboarding new merchants for its payments-gateway business; the impact is only being felt now
+Then comes what no call would include. In October, Rs 51 crore was diverted from a merchant account at Razorpay’s Malaysian unit, and in November gaps in a test environment let through unauthorised payouts of about Rs 26 crore. The company says it “cannot assure” it will recover either amount. Both came after September, the last month in the filing’s financials, so they show up in the risk factors, not the numbers: the document updates its own bad news.
+The filing also discloses that the SFIO, the government’s serious fraud investigator, has named both co-founders as co-accused in a case over onboarding lapses linked to Chinese shell companies. Razorpay says it has no association with those entities and is not a primary accused.
+The use of proceeds is where the filing parts ways with the company’s storytelling. Of the Rs 2,700 crore fresh issue, Rs 440 crore is for AI tool subscriptions and Rs 375 crore for hiring in the international business, which accounted for about 1% of payments volume in FY26, according to Entrackr. Earlier this year, Razorpay was calling agentic commerce the biggest disruption to payments since UPI. The filing says its AI products will stay in an “investment phase for an extended period” and that “there can be no assurance that we will be able to successfully develop or deploy such technologies”.
+A company that talks about its AI bet one way on stage and another in a legal document is giving others two versions to compare. The “no assurance” line is standard legal cover, so let’s not call it a retreat, but the extended investment phase is a specific admission. The offer also includes up to 306 million shares from existing holders, among them both co-founders and Tiger Global, so some of the people who know the company best are selling.
+The same week OpenAI rolled back its in-chat shopping agent, Razorpay launched what it called the biggest disruption to payments since UPI. But is it really?
+An earnings call has no real equivalent for guidance, and the offer document has a better substitute. An IPO’s guidance is its size and price, which change with each reissue of the filing and with market sentiment and appetite. Incred cut its fresh issue by 40%, and KKR, the subject of an older The Ken story about Incred’s merger, is selling at roughly 0.81X its acquisition cost. The Ken noted in June that Zepto’s papers left out average monthly transacting users and customer acquisition costs, which Blinkit and Instamart report every quarter. Then, it said something.
+The retail non-bank became one of the few unicorn non-banks in India since it merged with KKR’s Indian credit arm in 2022. This was a rare and one-of-a-kind deal that few can pull off. We now have the results to see
+Revenue is up 5X since FY24. So are losses. Yet the IPO filing leaves investors without key customer metrics and answers on FDI risks
+As Zepto prepares to list and the market’s approach to loss-making companies is evolving, here are four questions worth asking
+There is, of course, a case against all this. The company picks which numbers to show, lawyers vet every line, and it only looks backwards. But the alternative is a private company telling you very little, or telling you kayfabe, and I would take the prospectus.
+And this may be as good as it gets. Prism is due to list on 18 December, and once it and Razorpay are public, they move to quarterly results and a managed call. The papers are open to anyone, and the work is reading them side by side, which is what The Ken does.
+When Tata Capital’s updated draft came out in August 2025, Anand used it to show that Tata Motors Finance was a drag on Tata Capital. Now Prism, Razorpay, Incred and Phonepe have all put out papers or opened issues within 10 days of one another, and a year’s worth of earnings calls arrived at once.
+Merging a below-average business with an above-average one results in an average company. Investors in the IPO should take note
+The healthcare firm has introduced an uncommon plan offering cash rewards based on stock performance
+India’s second largest carmaker has set the ball rolling for what could be the country’s largest public share sale. Its Korean parent is set to take home a tidy sum, and much more
+(*Dayzero Holdings, in which Oyo founder and CEO Ritesh Agarwal is a director, is an investor in The Ken.)
+What do you think? Write to [sumit@the-ken.com](mailto:sumit@the-ken.com) with your thoughts and feedback or share them in the comments below.

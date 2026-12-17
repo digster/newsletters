@@ -1,0 +1,12 @@
+---
+id: "1a26b8d4ebcfd65d"
+subject: "Scientific instrument followup; interesting Substacks"
+from: "\"Graphomane (Neal Stephenson's Substack)\" <nealstephenson@substack.com>"
+to: ""
+date: 2026-12-12 18:39:02
+labels: ["CATEGORY_PERSONAL", "INBOX", "Neal Stephenson"]
+label_ids: ["CATEGORY_PERSONAL", "INBOX", "Label_3437328080567268575"]
+---
+During [my visit to Harvard’s collection of Historical Scientific Instruments](https://substack.com/redirect/a2d5812a-acba-4ad2-bbb9-df3264ea7ade?j=eyJ1IjoiOG81NG4ifQ.6oeetudtJEh-zO1onUJvtadWEdbodFIw0h4xbugrh1o) back in October I was accompanied by two old buddies from college days, Marco Kaltofen and James Taaffe. Since then both of them have inaugurated their own Substacks.
+[Marco Kaltofen](https://substack.com/@marcokaltofen) has been recording stories from his long and fascinating career using chemistry and nuclear physics to find substances in the environment that shouldn’t be there. [One of his recent posts](https://substack.com/redirect/5dc2a915-7e1e-443c-b6d9-ab9067a41264?j=eyJ1IjoiOG81NG4ifQ.6oeetudtJEh-zO1onUJvtadWEdbodFIw0h4xbugrh1o) describes, among other things, a visit to the USSR in the late 1980s, focused on Volgograd (the former Stalingrad). He’s too polite to mention it, but I accompanied him on that trip and later wrote up my notes in a document entitled Hero Tourists of the USSR, which might see the light of day sometime if I can find a copy—it exists only on paper in a filing cabinet somewhere. Marco’s account is probably better than mine.
+[James Taaffe](https://substack.com/@jaimetaaffe) is an omni-capable polymath with an indescribably broad and deep set of capabilities in hardware, software, math and science. After the Harvard visit he became interested in the Koenig Sound Analyzer, which I described in my post, and ended up [posting an article](https://substack.com/redirect/9e5a182e-7050-4c58-b9c2-6955959386ca?j=eyJ1IjoiOG81NG4ifQ.6oeetudtJEh-zO1onUJvtadWEdbodFIw0h4xbugrh1o) explaining how the thing works: why it doesn’t simply explode, and why it needs rapidly spinning mirrors. The post consists of a brief overview followed by a link to a PDF in which he goes into depth, including a mathematical model of pressure variations inside the brass spheres that are the device’s most prominent feature.
