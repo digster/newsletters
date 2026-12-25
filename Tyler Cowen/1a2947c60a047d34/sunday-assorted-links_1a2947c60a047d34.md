@@ -1,0 +1,15 @@
+---
+id: "1a2947c60a047d34"
+subject: "Sunday assorted links"
+from: "Marginal REVOLUTION <donotreply@wordpress.com>"
+to: ""
+date: 2026-12-20 17:25:08
+labels: ["CATEGORY_PERSONAL", "INBOX", "Tyler Cowen"]
+label_ids: ["CATEGORY_PERSONAL", "INBOX", "Label_2466199532210586699"]
+---
+1. [Coby Lefkowitz favorite recent buildings](https://marginalrevolution.com?action=user_content_redirect&uuid=df2ca14eccff5b44411bacdfc30bea005d80dce106ce62774981af4be13072b9&blog_id=42693868&post_id=94401&user_id=262258391&subs_id=225460721&signature=df12a6285dcd088932a2ba0f5f60fd83&email_name=new-post&encoded_url=aHR0cHM6Ly9idWlsZGluZ29wdGltaXNtLnN1YnN0YWNrLmNvbS9wL215LWZhdm9yaXRlLWJ1aWxkaW5ncy1mcm9tLXRoZS1sYXN0&email_id=f5977fedee2192466ed6959fe8ed94e7) (my picks would differ).
+2. [What does literature add to social science?](https://marginalrevolution.com?action=user_content_redirect&uuid=d4a8e523e4a4ea8e8cfa676acc2930bab11a388ce67023ff4331ff2c1cb655d8&blog_id=42693868&post_id=94401&user_id=262258391&subs_id=225460721&signature=e5bc22aefc9c37a39aa9052d41e99f84&email_name=new-post&encoded_url=aHR0cHM6Ly9jYXNzc3Vuc3RlaW4uc3Vic3RhY2suY29tL3AvbGl0ZXJhdHVyZS12cy1zb2NpYWwtc2NpZW5jZS1hbmQ&email_id=f5977fedee2192466ed6959fe8ed94e7)
+3. [Amazon drone delivery in the Cleveland area](https://marginalrevolution.com?action=user_content_redirect&uuid=25cae6bdf6fd566b461370c45b3b44a50442a30b9d2756c5792e60d2a1d9182c&blog_id=42693868&post_id=94401&user_id=262258391&subs_id=225460721&signature=5683829f5713250b3cda8a98b9c101aa&email_name=new-post&encoded_url=aHR0cHM6Ly9hcmJlc21hbi5zdWJzdGFjay5jb20vcC9zdWJ1cmJhbi1ibGFkZS1ydW5uZXI&email_id=f5977fedee2192466ed6959fe8ed94e7).
+5. [Major grants to Chinese universities](https://marginalrevolution.com?action=user_content_redirect&uuid=4865bbad316571054497fabcccd8405e10b208ff7586a41da2e8c893ac52b8bf&blog_id=42693868&post_id=94401&user_id=262258391&subs_id=225460721&signature=bb955dd1f2460fb4a00ac8e3bd68b02e&email_name=new-post&encoded_url=aHR0cHM6Ly93d3cuaW5zaWRlaGlnaGVyZWQuY29tL25ld3MvaW5zdGl0dXRpb25zLzIwMjYvMTIvMTcvZG9udC1zY29mZi1jaGluZXNlLXVuaXZlcnNpdGllcy1iYWNrZWQtYmlsbGlvbmFpcmVz&email_id=f5977fedee2192466ed6959fe8ed94e7).
+6. [Andrew Batson best books he read this year list](https://marginalrevolution.com?action=user_content_redirect&uuid=321b6ae8e02b4b169244b79c19bc376a000470578f66659e51318e7ae484ff3b&blog_id=42693868&post_id=94401&user_id=262258391&subs_id=225460721&signature=85e55cc5d9ffbe3d62391e48fdf8b554&email_name=new-post&encoded_url=aHR0cHM6Ly9hbmRyZXdiYXRzb24uY29tLzIwMjYvMTIvMTYvdGhlLWJlc3QtYm9va3MtaS1yZWFkLWluLTIwMjYv&email_id=f5977fedee2192466ed6959fe8ed94e7).
+7. [What transformative growth would look like in equities markets](https://marginalrevolution.com?action=user_content_redirect&uuid=a3db996f914cd2eaeb69d7c542bcd42e095cd601ea309799293cd2089e0c6939&blog_id=42693868&post_id=94401&user_id=262258391&subs_id=225460721&signature=80cc0d4276c5697e0ab5356de457ec13&email_name=new-post&encoded_url=aHR0cHM6Ly9kYXZpZHJlZ2FuY29ud2F5LnN1YnN0YWNrLmNvbS9wL2RvLWVxdWl0aWVzLXJldmVhbC1tYXJrZXQtZXhwZWN0YXRpb25zP3I9NTNqMHR6JnV0bV9jYW1wYWlnbj1wb3N0JnV0bV9tZWRpdW09d2Vi&email_id=f5977fedee2192466ed6959fe8ed94e7).

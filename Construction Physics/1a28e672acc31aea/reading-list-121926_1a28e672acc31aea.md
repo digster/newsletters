@@ -1,0 +1,28 @@
+---
+id: "1a28e672acc31aea"
+subject: "Reading List 12/19/26"
+from: "Construction Physics <constructionphysics@substack.com>"
+to: ""
+date: 2026-12-19 13:02:24
+labels: ["CATEGORY_PERSONAL", "Construction Physics", "INBOX", "UNREAD"]
+label_ids: ["CATEGORY_PERSONAL", "Label_8588207018748827248", "INBOX", "UNREAD"]
+---
+|
+Welcome to the reading list, a weekly roundup of news and links related to buildings, infrastructure, and industrial technology. This week we look at the US housing recession, China’s car manufacturing capacity glut, future oil and gas demand, Fervo’s $4.8 billion in geothermal financing, and more. Roughly 2/3rds of the reading list is paywalled, so for full access become a paid subscriber.
+No essay this week, but working on an analysis about the history of building technology that should be out next week.
+Columbus, Ohio rezones about 40% of the city as part of its “Zone In” program. The estimated housing capacity of the rezoned areas over the next 10 years went from 13,000 to 119,000. [[HousingWire](https://substack.com/redirect/f38e2c5c-57c1-43ba-814e-0d5b71508b09?j=eyJ1IjoiOG81NG4ifQ.6oeetudtJEh-zO1onUJvtadWEdbodFIw0h4xbugrh1o)]
+The US housing market is entering a recession. “As 30-year mortgage rates stay stuck above 7%, sellers are reducing prices and homebuilders are chasing buyers with incentives to revive sales. Even so, the market is plumbing new depths, with existing home sales last month tumbling to the lowest level since the aftermath of the 2008 financial crisis.” [[Bloomberg](https://substack.com/redirect/3bc2bdb5-7529-47c7-895b-abef44dca9be?j=eyJ1IjoiOG81NG4ifQ.6oeetudtJEh-zO1onUJvtadWEdbodFIw0h4xbugrh1o)]
+Related, all the major US homebuilders are showing lower gross margins this quarter compared to last year. [[X](https://substack.com/redirect/6302d7ec-cb3c-4b26-9deb-8175a7d2e0aa?j=eyJ1IjoiOG81NG4ifQ.6oeetudtJEh-zO1onUJvtadWEdbodFIw0h4xbugrh1o)]
+Also related, new building permits fall to their lowest level since April 2020. [[X](https://substack.com/redirect/8eb12d90-a208-4697-810f-5d6b68c6f0e2?j=eyJ1IjoiOG81NG4ifQ.6oeetudtJEh-zO1onUJvtadWEdbodFIw0h4xbugrh1o)]
+An interesting map of effective property tax rates by region. I had no idea that this varied so much from state to state. [[X](https://substack.com/redirect/83ef36c2-d8c9-490e-bcd1-486b6b756e93?j=eyJ1IjoiOG81NG4ifQ.6oeetudtJEh-zO1onUJvtadWEdbodFIw0h4xbugrh1o)]
+Samsung plans three additional semiconductor fabs for Texas, raising its investment in the state to $133 billion from $37 billion. [[Samsung](https://substack.com/redirect/9d65afde-1ee6-4a48-96c3-11db36c82318?j=eyJ1IjoiOG81NG4ifQ.6oeetudtJEh-zO1onUJvtadWEdbodFIw0h4xbugrh1o)]
+Mexico is apparently now second only to Taiwan as a source of server imports. Computer imports from Mexico were 27.5% of total Mexican US exports, up from 9.6% in 2024. [[Dallas Fed](https://substack.com/redirect/e0af5104-3269-4ac6-a33b-b74d6fc102bf?j=eyJ1IjoiOG81NG4ifQ.6oeetudtJEh-zO1onUJvtadWEdbodFIw0h4xbugrh1o)]
+Ford’s sales in China fell by 95% in less than 10 years. [[X](https://substack.com/redirect/b602d0aa-0945-4fbd-bb44-e0cb663996f3?j=eyJ1IjoiOG81NG4ifQ.6oeetudtJEh-zO1onUJvtadWEdbodFIw0h4xbugrh1o)]
+Related, car manufacturer Stellantis (owner of, among other brands, Dodge, Jeep, and Chrysler) plans to pause all North American assembly plants in January due to a large inventory of unsold cars. “According to a report by Automotive News, Jeep is holding around a six-month supply of vehicles, while Ram and Dodge are hovering around five months of inventory. The industry average is closer to three months’ supply.” [[Car and Driver](https://substack.com/redirect/22926302-9d9a-49fc-87ab-afaf4129a165?j=eyJ1IjoiOG81NG4ifQ.6oeetudtJEh-zO1onUJvtadWEdbodFIw0h4xbugrh1o)]
+Also related, China has more car manufacturing capacity sitting idle than Europe has in total. Most of that capacity belongs to foreign automakers. “Chinese automakers will be able to build 60.5 million light vehicles next year but will turn out only 29.3 million, Bank of America analysts estimated in a note last week, leaving roughly 31 million units of capacity unused. That’s more than Europe’s entire production base of 25.7 million.” [[Yahoo Finance](https://substack.com/redirect/ee3df698-4fc2-4416-87c0-c9e428b03b9e?j=eyJ1IjoiOG81NG4ifQ.6oeetudtJEh-zO1onUJvtadWEdbodFIw0h4xbugrh1o)]
+Here’s a cool manufacturing process I haven’t seen before — using the heating from an unfocused laser cutter to bend the metal in addition to cutting it. [[YouTube](https://substack.com/redirect/66d01faa-9454-4a86-821c-0a6dd9d5b0ae?j=eyJ1IjoiOG81NG4ifQ.6oeetudtJEh-zO1onUJvtadWEdbodFIw0h4xbugrh1o)]
+Geothermal startup Fervo gets a conditional commitment of $4.8 billion (!) from the DOE to finance a 1 GW expansion of its Cape Station geothermal plant: a 400 MW phase currently under construction and a future 600 MW phase. [[Fervo](https://substack.com/redirect/f4ab226e-f042-4095-8a04-eb3138d0131a?j=eyJ1IjoiOG81NG4ifQ.6oeetudtJEh-zO1onUJvtadWEdbodFIw0h4xbugrh1o)]
+There are now at least 130 planned behind-the-meter gas plants to power data centers, up from 74 earlier this year. [[Reuters, via EnergyNow](https://substack.com/redirect/6ab0cdd5-191f-4ec9-a042-aea1dbe6224a?j=eyJ1IjoiOG81NG4ifQ.6oeetudtJEh-zO1onUJvtadWEdbodFIw0h4xbugrh1o)]
+Some interesting predictions of future oil and gas demand from a recent BP presentation. [[BP](https://substack.com/redirect/2e8049b4-abd8-4bd6-bcd0-7be3eedfe137?j=eyJ1IjoiOG81NG4ifQ.6oeetudtJEh-zO1onUJvtadWEdbodFIw0h4xbugrh1o)]
+Become a paying subscriber of Construction Physics to get access to this post and other subscriber-only content.
+| Weekly news, links, and books posts about construction, housing, infrastructure, and building things. |

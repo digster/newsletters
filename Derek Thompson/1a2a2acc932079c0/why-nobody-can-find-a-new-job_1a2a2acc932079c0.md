@@ -1,0 +1,11 @@
+---
+id: "1a2a2acc932079c0"
+subject: "Why Nobody Can Find a New Job"
+from: "Derek Thompson <derekthompson@substack.com>"
+to: ""
+date: 2026-12-23 11:02:03
+labels: ["CATEGORY_PERSONAL", "Derek Thompson", "INBOX"]
+label_ids: ["CATEGORY_PERSONAL", "Label_8084010501914573198", "INBOX"]
+---
+Hello and thank you for reading! If you’ve been waiting to subscribe to this Substack, or if you’re looking to buy a last-minute gift for a friend, consider supporting this newsletter. I’m offering a 20-percent-off holiday discount. Subscribe Does it sometimes feel like the US economy has stopped hiring? In a country with more than 300 million people, employment shrank by 6,000 jobs in November after growing by just 3,000 in September. The share of Americans getting hired this fall was roughly the same as in the midst of the Great Recession in early 2009. Perhaps America is running out of new workers because it’s running out of new people. Population growth has slowed dramatically, falling below 1 percent to its lowest level in more than a century. A frigid labor market might partly reflect a national population that’s all but frozen stiff. Population stagnation cannot explain the entire hiring freeze. After all, in a typical economy with a low unemployment rate such as this one, you have lots of people quitting jobs to find new ones. But something else seems to be blocking the movement of workers into new jobs. One possible culprit is artificial intelligence. Ben Casselman at the New York Times But these jobs account for just a sliver of the labor force. Something broader seems to be freezing the job market. According to several economists, AI may be partly to blame, but not in the way techno-utopians predicted. Rather than making work and hiring more efficient, AI may be creating a dystopian job market for applicants and employers alike. Why AI Makes It Harder For You to Get a New Job...Keep reading with a 7-day free trialSubscribe to Derek Thompson to keep reading this post and get 7 days of free access to the full post archives. A subscription gets you:
+|

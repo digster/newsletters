@@ -1,0 +1,17 @@
+---
+id: "1a2a170471f8acbe"
+subject: "Matt Clifford on where the food is good and why"
+from: "Marginal REVOLUTION <donotreply@wordpress.com>"
+to: ""
+date: 2026-12-23 05:46:59
+labels: ["CATEGORY_PERSONAL", "INBOX", "Tyler Cowen"]
+label_ids: ["CATEGORY_PERSONAL", "INBOX", "Label_2466199532210586699"]
+---
+Borrowing an approach from the economist
+[Joel Waldfogel], I ran this for 87 cuisines, using ~280,000 restaurant listings in 25 countries and adjusting for migration and distance. Then I added three opinion-based measures:
+[YouGov](https://marginalrevolution.com?action=user_content_redirect&uuid=ffbb8fa961544eb8d22b153da74db75b285b8f282bbbbb40d86079dd0ecf77c7&blog_id=42693868&post_id=94430&user_id=262258391&subs_id=225460721&signature=860c6cdca095d5d0e1055954fc26db6a&email_name=new-post&encoded_url=aHR0cHM6Ly95b3Vnb3YuY29tL2VuLWdiL2FydGljbGVzLzIyNjMyLWl0YWxpYW4tY3Vpc2luZS13b3JsZHMtbW9zdC1wb3B1bGFy&email_id=aef530424945836061bb1de69d14f384)asked 25,000 people in 24 countries whether they liked the cuisines they’d tried. I dropped everyone’s verdict on their own.[TasteAtlas](https://marginalrevolution.com?action=user_content_redirect&uuid=d430898717b938f4685930a39a051600ff5a8444e24c2bf64c92973903348cc9&blog_id=42693868&post_id=94430&user_id=262258391&subs_id=225460721&signature=01a2bbee7b8f13e70b920f0e58c4caaf&email_name=new-post&encoded_url=aHR0cHM6Ly93d3cudGFzdGVhdGxhcy5jb20vYmVzdC9jdWlzaW5lcw=&email_id=aef530424945836061bb1de69d14f384)scores cuisines using ~700,000 ratings of individual foods.[Ranker](https://marginalrevolution.com?action=user_content_redirect&uuid=b5702581d7d98cc6b434aa3789d11f0109f7e75de94dff0675d19819a232b119&blog_id=42693868&post_id=94430&user_id=262258391&subs_id=225460721&signature=5cd3f3726d71264a02fe3e6d5510a472&email_name=new-post&encoded_url=aHR0cHM6Ly93d3cucmFua2VyLmNvbS9saXN0L2NvdW50cmllcy13aXRoLXRoZS1iZXN0LWZvb2QvcmFua2VyLXRyYXZlbA=&email_id=aef530424945836061bb1de69d14f384)has 88,000 people voting on which country has the best food. (They put the Kingdom of Naples 11th, so I wouldn’t rely on it alone.)
+Each is flawed, but they agree surprisingly well: every pair correlates at between 0.6 and 0.8. So I averaged them. The top ten are Italy, Mexico, Japan, China, Greece, Spain, France, India, Thailand and Turkey...
+The best single predictor is disappointingly dull: population. On its own it explains over a third of the observed variation.
+There are 166 land borders between the countries in the data. The more populous neighbour has the better-regarded food 75% of the time. The richer one wins just 53% of the time, i.e. a coin toss. Even in Frank’s nine hand-picked pairs, his winner is the bigger country in seven.
+Some of this is just fame. But I’d guess it’s also because we judge a cuisine by its greatest hits. A big country has more regions and more cooks, so it gets more tickets in the lottery. Its best ten dishes will tend to beat a small country’s best ten even if the average meal is identical. Frank gets close to this when he wonders how we’d rate Guatemala if it happened to contain Oaxaca.
+Here is [the full essay](https://marginalrevolution.com?action=user_content_redirect&uuid=bf235b3c2239322a55cf8aec1f01627c8c4c52a3c848ac30f3fd17472b737032&blog_id=42693868&post_id=94430&user_id=262258391&subs_id=225460721&signature=d20d697910183dadd08f5f26e57ea2db&email_name=new-post&encoded_url=aHR0cHM6Ly9tYXR0Y2xpZmZvcmQuc3Vic3RhY2suY29tL3AvY2FuLXlvdS1ydW4tYS1yZWdyZXNzaW9uLW9uLWRpbm5lcg=&email_id=aef530424945836061bb1de69d14f384), Paul Romer should be happy.
